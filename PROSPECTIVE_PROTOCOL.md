@@ -1,8 +1,10 @@
 # Prospective one-probe replication protocol
 
-**Registration point:** this file is committed before downloading or measuring any
-prospective target outcomes. The historical source bank, classifiers, probe,
-forecast rules, and eight-condition suite are frozen.
+**Registration point:** this file was first committed before downloading or
+measuring any prospective target outcomes. A pre-outcome correction below
+replaces overlapping pilot candidates and fixes the final candidate order. The
+historical source bank, classifiers, probe, forecast rules, and eight-condition
+suite are frozen.
 
 ## Question and decision
 
@@ -28,29 +30,31 @@ there**. We will not infer a license from public availability or redistribute
 raw datasets. The run will save the record URL, license field, data-file URL,
 download SHA-256, and eligibility decision for every attempted record.
 
-Use the first eight eligible records, in this fixed order:
+Use the first eight eligible records, in this corrected fixed order:
 
 | Order | UCI record | Dataset family | UCI source | License reported by UCI API |
 |---:|---|---|---|---|
-| 1 | Iris (53) | plant morphology | https://archive.ics.uci.edu/dataset/53/iris | not specified |
-| 2 | Wine (109) | wine chemistry | https://archive.ics.uci.edu/dataset/109/wine | not specified |
-| 3 | Image Segmentation (50) | image texture | https://archive.ics.uci.edu/dataset/50/image+segmentation | not specified |
-| 4 | Optical Recognition of Handwritten Digits (80) | handwritten digits | https://archive.ics.uci.edu/dataset/80/optical+recognition+of+handwritten+digits | not specified |
-| 5 | Page Blocks Classification (78) | document layout | https://archive.ics.uci.edu/dataset/78/page+blocks+classification | not specified |
-| 6 | Covertype (31) | forest cover | https://archive.ics.uci.edu/dataset/31/covertype | not specified |
-| 7 | Cardiotocography (193), target `NSP` | fetal cardiotocography | https://archive.ics.uci.edu/dataset/193/cardiotocography | not specified |
-| 8 | EEG Eye State (264) | EEG state | https://archive.ics.uci.edu/dataset/264/eeg+eye+state | not specified |
+| 1 | Page Blocks Classification (78) | document layout | https://archive.ics.uci.edu/dataset/78/page+blocks+classification | not specified |
+| 2 | Covertype (31) | forest cover | https://archive.ics.uci.edu/dataset/31/covertype | not specified |
+| 3 | Cardiotocography (193), target `NSP` | fetal cardiotocography | https://archive.ics.uci.edu/dataset/193/cardiotocography | not specified |
+| 4 | EEG Eye State (264) | EEG state | https://archive.ics.uci.edu/dataset/264/eeg+eye+state | not specified |
+| 5 | Image Segmentation (50) | image texture | https://archive.ics.uci.edu/dataset/50/image+segmentation | not specified |
+| 6 | ILPD (Indian Liver Patient Dataset) (225) | liver disease | https://archive.ics.uci.edu/dataset/225/ilpd+indian+liver+patient+dataset | not specified |
+| 7 | Ozone Level Detection (172) | atmospheric measurements | https://archive.ics.uci.edu/dataset/172/ozone+level+detection | not specified |
+| 8 | Skin Segmentation (229) | skin pixels | https://archive.ics.uci.edu/dataset/229/skin+segmentation | not specified |
 
 If a candidate is ineligible, attempt the next record in this ordered
 replacement list until eight eligible families are obtained or the list is
 exhausted. Each has no dataset-specific license specified by the UCI API:
 
-1. Diabetes (34), diabetes measurements:
+1. Dermatology (33), clinical features:
+   https://archive.ics.uci.edu/dataset/33/dermatology
+2. Horse Colic (47), veterinary clinical features:
+   https://archive.ics.uci.edu/dataset/47/horse+colic
+3. Thyroid Disease (102), thyroid features:
+   https://archive.ics.uci.edu/dataset/102/thyroid+disease
+4. Diabetes (34), diabetes measurements:
    https://archive.ics.uci.edu/dataset/34/diabetes
-2. Skin Segmentation (229), skin pixels:
-   https://archive.ics.uci.edu/dataset/229/skin+segmentation
-3. Ozone Level Detection (172), atmospheric measurements:
-   https://archive.ics.uci.edu/dataset/172/ozone+level+detection
 
 Record 193 has two possible targets in its metadata; `NSP` is fixed in advance.
 No other target is substituted after seeing results.
@@ -61,10 +65,12 @@ Before any outcomes are measured, compare all candidate/replacement IDs and
 families against `dataset_manifest.json`, `external/manifest.json`, the pilot,
 development, timed-replication and historical one-probe records. Reject exact
 record IDs already used, and reject a dataset that is a documented alternate
-version or task from an already-used family. In particular, do not add
-Pen-Based Digits (81) or Letter Recognition (59) alongside Optical Digits (80),
-or another version of a source-bank record. Do not select on any corruption
-outcome. Save the audit and explain each rejection.
+version or task from an already-used family. In particular, the pilot used scikit-learn's Iris, Wine, Breast Cancer, and
+Digits datasets. Exclude their UCI equivalents or related versions (Iris 53,
+Wine 109, Breast Cancer 16/17, and handwritten-digit records 59/80/81). Do not
+add Statlog Image Segmentation (147) alongside Image Segmentation (50), or
+SPECTF Heart (96) alongside the already-seen SPECT Heart family (95). Do not
+select on any corruption outcome. Save the audit and explain each rejection.
 
 ## Eligibility and exclusions
 
@@ -128,8 +134,8 @@ For each dataset and classifier, report MAE in balanced-accuracy percentage
 points over the eight forecasts. Give datasets equal weight. Report offset
 relative MAE reduction against `pool`, and probe-match relative reduction
 against both `pool` and `offset`. Use a paired percentile bootstrap over the
-predeclared dataset-family clusters (Image Segmentation and Optical Digits are
-one image-data cluster; every other dataset has its own cluster; 10,000
+predeclared dataset-family clusters (Image Segmentation and Skin Segmentation
+are one image-data cluster; every other dataset has its own cluster; 10,000
 resamples, seed `20261204`); report
 the 95% interval and family count. With fewer than 10 families, label intervals
 exploratory. A zero baseline MAE makes a relative reduction undefined and must
@@ -149,6 +155,17 @@ The cap is fixed in advance; finish the current dataset/model pair, save
 partial results, and report any uncompleted candidates and the exact blocker.
 Network use is limited to public UCI metadata and dataset downloads. No paid
 data, remote compute, or parallel cloud service.
+
+## Pre-outcome correction, committed before any target measurement
+
+The initial protocol commit listed Iris, Wine, and Optical Digits. A final audit
+of `pilot.py` and the research notebook showed that these overlap the pilot's
+Iris, Wine, and handwritten-digit datasets, respectively. Before any target
+outcome was accessed, the candidate panel was replaced with the corrected order
+above. This correction was committed as a separate follow-up commit; the first
+protocol commit remains in history. This version supersedes only the candidate
+order and explicitly names pilot overlaps; all methods, eligibility, seeds,
+metrics, and compute limits remain unchanged.
 
 ## Outputs and stopping
 
