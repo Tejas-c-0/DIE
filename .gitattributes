@@ -6,3 +6,6 @@ replication/*.json text eol=lf
 replication/*.sha256 text eol=lf
 external/*.csv text eol=lf
 external/*.json text eol=lf
+
+# Keep the exact bytes of the forecast file sealed before scoring.
+prospective/forecasts.csv -text
