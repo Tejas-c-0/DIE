@@ -1,0 +1,44 @@
+{
+  "python": "3.12.7",
+  "packages": {
+    "numpy": "2.4.4",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.0",
+    "threadpoolctl": "3.6.0",
+    "joblib": "1.5.3"
+  },
+  "datasets": {
+    "iris": {
+      "shape": [
+        150,
+        4
+      ],
+      "classes": 3,
+      "sha256": "aa06b8008ceba42efc654be0f83fdafc786239c9e8f13146044d078f5aab8f23"
+    },
+    "wine": {
+      "shape": [
+        178,
+        13
+      ],
+      "classes": 3,
+      "sha256": "3a28849ef2366c4b9d4e382b3fa5624a66f693c04d7fdcf43c529bbb0bb338d7"
+    },
+    "breast_cancer": {
+      "shape": [
+        569,
+        30
+      ],
+      "classes": 2,
+      "sha256": "25e2eb7b7a8745b1bde5ba18bc4969983d2e2f403291ecd5bde4a29ef30c3859"
+    },
+    "digits": {
+      "shape": [
+        1797,
+        64
+      ],
+      "classes": 10,
+      "sha256": "f6d9e39f37dc45d327f6db33428ee58970ccceabb2535a5c179de35886b70443"
+    }
+  }
+}

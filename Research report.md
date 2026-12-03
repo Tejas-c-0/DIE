@@ -1,0 +1,69 @@
+# Project DIE | Can vulnerability memory transfer between datasets?
+
+**Initial research report · 3 December 2026 · Day 30 target: 1 January 2027 · ₹0 incremental spend**
+
+Choosing a similar dataset made the predicted loss of balanced accuracy less accurate on average. Across four held-out tasks the mean absolute error was **11.97 percentage points** for nearest-dataset memory and **9.48** for the average of all three source profiles. Matching helped one task. Both methods chose the most damaging error family on all 20 splits. The first result argues against this retrieval rule. The second reveals that this benchmark gives the prioritization rule little opportunity to distinguish datasets.
+
+## What has already been done?
+
+This targeted review checked primary papers and author or publisher records available on 3 December 2026. Searches combined artificial immune memory and clonal selection, error sensitivity profiles, tabular corruption benchmarks, dataset metafeatures, held-out dataset performance-drop prediction, and cold-start algorithm selection. The scope is classification on structured data. Coverage is selective. The review does not establish priority or exhaust conference proceedings, patents, or unpublished work.
+
+- **Artificial immune memory.** De Castro and Von Zuben used affinity-based selection, cloning and mutation, with computational memory demonstrated in pattern recognition. A stored exemplar retrieved by similarity is an established idea. DIE borrows the memory analogy and implements ordinary nearest-neighbour retrieval. Clonal selection and adaptive repair are outside this experiment. [Learning and Optimization Using the Clonal Selection Principle](https://www.cs.unm.edu/~forrest/classes/immuno-class/readings/DeCastro.pdf)
+- **Measuring sensitivity.** JENGA varies serving-data errors and measures their effects on model predictions. The 2026 Error Sensitivity Profile preprint measures model-specific sensitivity to errors in individual or multiple training features. These studies establish both controlled perturbation and sensitivity profiling as precedents. A profile here has nine entries: one signed loss per family and rate. [JENGA](https://ssc.io/pdf/jenga.pdf) · [Error Sensitivity Profile](https://arxiv.org/abs/2604.25765)
+- **Predicting performance without serving labels.** Schelter, Rukat and Biessmann learn how the outputs of a particular pretrained classifier behave under simulated shifts to estimate its performance on incoming batches. DIE asks a prospective question about a different task before observing its corrupted batch. [Learning to Validate the Predictions of Black Box Classifiers on Unseen Data](https://ssc.io/pdf/blackbox-performance-prediction.pdf)
+- **Transfer by dataset characteristics.** Cunha and colleagues relate dataset characteristics to algorithm performance to recommend an algorithm on a new collaborative-filtering task. DIE changes the outcome being predicted to a vector of corruption losses. The underlying transfer strategy has clear precedent. [Selecting Collaborative Filtering Algorithms Using Metalearning](https://mlanthology.org/ecmlpkdd/2016/cunha2016ecmlpkdd-selecting/)
+- **Closest overlap.** Patil and colleagues explicitly use dataset characteristics and known missingness mechanisms to predict accuracy loss. Their abstract reports five datasets and a rate-only predictor performing best when a whole dataset was held out. This independently reported result directly overlaps the broad DIE hypothesis. Their endpoint, pipelines and error generators differ, so the two studies' error magnitudes are not directly comparable. We checked the published abstract and did not independently reproduce it. [Predicting Model Performance When Real-World Data Has Multiple Types of Missing Information](https://www.rjwave.org/jaafr/viewpaperforall.php?paper=JAAFR2610418)
+
+**What could still contribute?** A reproducible comparison of transferable profiles across several distinct error mechanisms, with all target corruption measurements withheld and explicit accounting for failures of retrieval. The value would come from showing when matching helps, when pooling is safer, and whether either changes the first test an engineer should run. This remains a candidate empirical contribution. The broad invention claim is unsupported.
+
+## Experimental protocol
+
+**Question.** Given a clean, unfamiliar numeric table and a specified fault family and rate, can its clean training-feature signature identify another dataset with a more informative response profile than the source average? The downstream classifier is fixed. Training labels fit the classifier. Computing the signature requires only clean training features. Target corruption outcomes and test labels are reserved for evaluation.
+
+**Public tasks.** Iris (150 rows, 4 features, 3 classes), Wine (178, 13, 3), Breast Cancer Wisconsin Diagnostic (569, 30, 2), and Digits (1,797, 64, 10). These ship with scikit-learn and run offline. Digits consists of flattened image intensities and is a deliberate domain-stretch case. The other three contain conventional numeric measurements. Package version and array fingerprints are in results/manifest.json. [Dataset descriptions and original references](https://scikit-learn.org/stable/datasets/toy_dataset.html)
+
+**Measurement.** For each task and seed (11, 29, 47, 71, 97), take a stratified 70/30 row split. Fit standardization and logistic regression on the clean training rows once. Balanced accuracy is mean per-class recall. The observed loss is 100 times clean minus corrupted balanced accuracy measured on the same test rows. Retain negative losses. Only test features are altered. Labels and original arrays are preserved.
+
+**Faults.** Independently mask cells with probability 0.10, 0.30 or 0.50. A single uniform draw matrix per split gives nested rates and identical masks across families. Replace masked cells with (i) the training-column median, equivalent to median-imputed random missingness, (ii) independent draws with replacement from each corresponding training column, or (iii) the original value plus a random signed offset of five training-column standard deviations. The rate refers to attempted replacement. Some cells retain their value. The spike magnitude is intentionally severe and can produce physically implausible values.
+
+**Memory.** Store each source signature alongside its nine observed losses. The signature contains log training-row count, log feature count, mean absolute pairwise Pearson correlation over nonconstant columns, and the fraction of numeric zeros. Within each seed, hold out an entire dataset. Scale signature coordinates by their standard deviations across the three source datasets (use one for zero variance). Retrieve the source with the smallest Euclidean distance and copy its profile. Every method predicts exactly the same nine conditions. All source records matching a target dataset are excluded. No parameters were optimized. This implementation assumes at least two nonconstant columns.
+
+**Comparators and endpoints.** Pooling predicts the source mean separately for each fault and rate. A coordinate-wise source median and a constant prediction of zero provide additional controls. The primary endpoint is absolute prediction error averaged over nine conditions, then seeds, then datasets with equal weight. The secondary endpoint is top-family regret: average loss across rates for the true worst family minus that for the predicted worst family. The family order median, resample, spike breaks exact ties. Regret and absolute error are in percentage points.
+
+**Falsifiable hypotheses.** H1 predicts smaller mean absolute error for nearest-dataset memory than for condition-specific pooling. H2 predicts lower mean top-family regret for memory. A tie fails a directional prediction. The pilot is exploratory and there is no external preregistration. For a follow-up, define a practically meaningful H1 effect as at least a 2% relative reduction in prediction error. That threshold concerns the accuracy of vulnerability forecasts, not a gain in the classifier's own accuracy.
+
+## Observed results
+
+Twenty clean classifier fits produced 180 corrupted evaluations and 720 forecasts across the four methods. Every method used all four held-out tasks. Each entry below is the average over five seeds and nine conditions.
+
+| Held-out task | Retrieved source on all five seeds | Memory error | Pooled error | Memory minus pooled |
+|---|---|---:|---:|---:|
+| Iris | Wine | 7.06 | 7.04 | +0.02 |
+| Wine | Breast Cancer Wisconsin | 10.58 | 4.30 | +6.28 |
+| Breast Cancer Wisconsin | Wine | 10.58 | 14.81 | −4.23 |
+| Digits | Breast Cancer Wisconsin | 19.67 | 11.78 | +7.89 |
+| Equal-task mean | | **11.97** | **9.48** | **+2.49** |
+
+Differences use unrounded values. The source median scored 9.485 points, close to the source mean of 9.484. Predicting zero loss scored 20.87. The improvement over zero shows that past experiments contained useful information about typical fault effects. H1 failed the pilot comparison: selecting a donor increased error by about 26% relative to pooling.
+
+The largest miss occurred when Digits retrieved Breast Cancer Wisconsin. Across rates and seeds, spikes cost Digits 52.22 points and Breast Cancer Wisconsin 19.16. The clean balanced accuracies of both averaged about 97%. Similar clean performance alone would have hidden this difference. Even excluding Digits from the final average, the other three target differences average +0.69 points; this descriptive calculation keeps the original source pools.
+
+Spike was the worst family on every split. Memory, pooling and the source median each had zero regret. Predicting zero, with the specified tie rule, had 23.35 points of regret. H2 obtained a tie. A fixed policy that always selects spike would also achieve zero regret here. The fault family and amplitude largely determine this decision.
+
+## Limits and decision for the sprint
+
+Four convenience tasks provide four task-level observations. Repeated seeds share rows, and outer folds share source datasets. Treating the 180 perturbations as independent experiments would produce false precision. The pilot supports descriptive paired results only. All four tasks are small and numeric. One classifier, independent cell masks, a single damage draw per split, and an extreme spike leave open the performance on mixed data, correlated faults and other model families. Only three possible donors were available per fold. Standardizing distances using so few sources can give unstable weights to signature dimensions. Neither speed savings, repair quality, nor real-world fault prevalence was evaluated.
+
+**4–10 December — freeze a replication.** Register task IDs, hashes, family grouping, exclusions, code revision, primary metric and analysis before opening replication outcomes. Target at least 20 additional independently sourced numeric classification tasks with retrievable licenses and feasible local runtime. Deduplicate versions and common source populations. Use the four pilot tasks for development only. Record unavailable datasets, reasons and replacements under a fixed eligibility order. Separate development sources from a final unseen target panel by dataset family.
+
+**11–20 December — build the source bank.** Keep the pilot conditions for direct replication. Compare a ridge meta-regressor and distance-weighted retrieval with pooled means, pooled medians and signature-shuffled retrieval. Tune on source-family folds only. Freeze the chosen estimator and all transforms before final evaluation. On source tasks choose a secondary fault suite with moderate spikes, whole-column faults and block missingness. Log model-fit, profiling and retrieval times on the same machine. Use a tree ensemble as a separately reported model replication.
+
+**21–28 December — evaluate once.** Fix the source bank. For each untouched target, save forecasts before scoring any target fault. Average repeated measurements within task. Bootstrap independent target families with replacement 10,000 times for a paired 95% interval on relative MAE reduction versus pooling. Condition the interval on the fixed source bank. Publish all target differences and all exclusions. Treat secondary regret descriptively, including fixed-family and shuffled controls. If the target panel is too small or the baseline MAE is zero, report raw differences and defer the relative-effect decision.
+
+**29 December–1 January — decide and release for review.** Advance a transfer-benefit claim only if the reduction is at least 2% and the interval's lower bound exceeds zero on the untouched panel. A bound above 2% would additionally support a minimum 2% benefit. Otherwise report the negative or inconclusive result and retain pooling as the reference. If the new suite also produces a universal worst family, report the prioritization question as unresolved. A larger independent panel, final protocol registration, realistic error calibration, and independent rerun are outstanding. The initial run used local CPU and bundled public data.
+
+## Reproduction
+
+Unzip the package and work from its directory. Python 3.12.7 was used. Install the recorded dependencies with `python -m pip install -r requirements.txt`. Run `python pilot.py --out rerun` to preserve the supplied results. Open the executed notebook in Jupyter and choose Run All to reproduce the measurements independently of the saved CSVs. Its implementation is embedded.
+
+The results directory contains paired clean and corrupted scores (measurements.csv), every forecast and its observed target (predictions.csv), per-split MAE and regret (scores.csv), training-only descriptors (signatures.csv), and the environment and dataset fingerprints (manifest.json). All scores use percentage-point units. The executable code is the reference for masks, seeds and averaging.
