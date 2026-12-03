@@ -63,8 +63,36 @@ def comparison(summary):
     plt.close(fig)
 
 
+def damage_curves(path):
+    frame=pd.read_csv(path)
+    aggregate=(frame.groupby(["model","id","family","rate"])["drop"].mean()
+               .groupby(["model","family","rate"]).mean().reset_index())
+    fig,axes=plt.subplots(1,2,figsize=(10,4.65),sharey=True)
+    fig.patch.set_facecolor(PAPER)
+    for ax,model,title in zip(axes,["logistic","forest"],["Logistic regression","Random forest"]):
+        ax.set_facecolor(PAPER)
+        for family,label,color,marker in (("median","Median replacement",GRAY,"o"),
+                                         ("resample","Column resampling","#705a8a","s"),
+                                         ("spike","Five-SD spikes",TEAL,"^")):
+            data=aggregate[(aggregate.model==model)&(aggregate.family==family)]
+            ax.plot(100*data.rate,data["drop"],marker=marker,color=color,label=label,linewidth=2)
+        ax.set_title(title,loc="left",fontweight="bold",color=INK)
+        ax.set_xticks([10,30,50])
+        ax.set_xlabel("Masked cells (%)")
+        ax.grid(axis="y",alpha=.18)
+        ax.spines[["right","top"]].set_visible(False)
+    axes[0].set_ylabel("Balanced accuracy lost (percentage points)")
+    fig.suptitle("Measured damage as more cells are corrupted",fontweight="bold",size=17,color=INK)
+    axes[0].legend(loc="upper center",bbox_to_anchor=(1.05,-.20),ncol=3,frameon=False)
+    fig.tight_layout()
+    fig.savefig(ASSETS/"measured-damage.png",dpi=155,bbox_inches="tight")
+    plt.close(fig)
+
+
 if __name__=="__main__":
     overview()
     summary=ROOT/"replication"/"by_dataset.csv"
     if summary.exists():
         comparison(summary)
+
+        damage_curves(ROOT/"replication"/"target_records.csv.gz")

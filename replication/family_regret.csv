@@ -1,0 +1,7 @@
+model,method,regret
+forest,nearest,1.8734346570766314
+forest,pooled,1.2207881686461295
+forest,weighted,1.2207881686461295
+logistic,nearest,1.2159256283439004
+logistic,pooled,0.6534603312818756
+logistic,weighted,0.6534603312818756

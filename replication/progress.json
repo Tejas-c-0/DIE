@@ -1,0 +1,5466 @@
+{
+  "started_utc": "2026-12-03T08:43:40.799543+00:00",
+  "seconds_requested": 1800,
+  "source": [
+    52,
+    151,
+    17,
+    94,
+    159,
+    267,
+    43
+  ],
+  "target": [
+    146,
+    329,
+    545,
+    572,
+    327,
+    602,
+    850,
+    863
+  ],
+  "blocks": [
+    {
+      "name": "101-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:43:41.623376+00:00",
+      "elapsed_s": 0.828
+    },
+    {
+      "name": "101-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:43:46.098636+00:00",
+      "elapsed_s": 5.297
+    },
+    {
+      "name": "102-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:43:47.087986+00:00",
+      "elapsed_s": 6.297
+    },
+    {
+      "name": "102-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:43:51.161719+00:00",
+      "elapsed_s": 10.36
+    },
+    {
+      "name": "103-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:43:51.912260+00:00",
+      "elapsed_s": 11.11
+    },
+    {
+      "name": "103-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:43:57.104730+00:00",
+      "elapsed_s": 16.313
+    },
+    {
+      "name": "104-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:43:57.804685+00:00",
+      "elapsed_s": 17.016
+    },
+    {
+      "name": "104-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:44:02.449833+00:00",
+      "elapsed_s": 21.657
+    },
+    {
+      "name": "105-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:44:03.525313+00:00",
+      "elapsed_s": 22.735
+    },
+    {
+      "name": "105-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:44:10.038143+00:00",
+      "elapsed_s": 29.235
+    },
+    {
+      "name": "106-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:44:10.993056+00:00",
+      "elapsed_s": 30.203
+    },
+    {
+      "name": "106-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:44:17.773656+00:00",
+      "elapsed_s": 36.985
+    },
+    {
+      "name": "107-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:44:18.840615+00:00",
+      "elapsed_s": 38.047
+    },
+    {
+      "name": "107-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:44:25.103418+00:00",
+      "elapsed_s": 44.313
+    },
+    {
+      "name": "108-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:44:26.500343+00:00",
+      "elapsed_s": 45.703
+    },
+    {
+      "name": "108-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:44:31.533432+00:00",
+      "elapsed_s": 50.735
+    },
+    {
+      "name": "109-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:44:32.416578+00:00",
+      "elapsed_s": 51.625
+    },
+    {
+      "name": "109-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:44:37.012500+00:00",
+      "elapsed_s": 56.219
+    },
+    {
+      "name": "110-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:44:37.721878+00:00",
+      "elapsed_s": 56.922
+    },
+    {
+      "name": "110-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:44:42.220168+00:00",
+      "elapsed_s": 61.422
+    },
+    {
+      "name": "111-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:44:43.117997+00:00",
+      "elapsed_s": 62.328
+    },
+    {
+      "name": "111-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:44:48.174409+00:00",
+      "elapsed_s": 67.375
+    },
+    {
+      "name": "112-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:44:49.035967+00:00",
+      "elapsed_s": 68.235
+    },
+    {
+      "name": "112-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:44:54.297070+00:00",
+      "elapsed_s": 73.5
+    },
+    {
+      "name": "113-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:44:55.211186+00:00",
+      "elapsed_s": 74.422
+    },
+    {
+      "name": "113-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:45:00.371776+00:00",
+      "elapsed_s": 79.578
+    },
+    {
+      "name": "114-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:45:01.292470+00:00",
+      "elapsed_s": 80.5
+    },
+    {
+      "name": "114-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:45:05.624326+00:00",
+      "elapsed_s": 84.828
+    },
+    {
+      "name": "115-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:45:06.416688+00:00",
+      "elapsed_s": 85.625
+    },
+    {
+      "name": "115-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:45:10.706520+00:00",
+      "elapsed_s": 89.907
+    },
+    {
+      "name": "116-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:45:11.401867+00:00",
+      "elapsed_s": 90.61
+    },
+    {
+      "name": "116-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:45:15.681168+00:00",
+      "elapsed_s": 94.891
+    },
+    {
+      "name": "117-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:45:16.342974+00:00",
+      "elapsed_s": 95.547
+    },
+    {
+      "name": "117-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:45:20.765725+00:00",
+      "elapsed_s": 99.969
+    },
+    {
+      "name": "118-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:45:21.546381+00:00",
+      "elapsed_s": 100.75
+    },
+    {
+      "name": "118-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:45:26.700815+00:00",
+      "elapsed_s": 105.907
+    },
+    {
+      "name": "119-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:45:27.586898+00:00",
+      "elapsed_s": 106.797
+    },
+    {
+      "name": "119-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:45:32.554179+00:00",
+      "elapsed_s": 111.75
+    },
+    {
+      "name": "120-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:45:33.416978+00:00",
+      "elapsed_s": 112.625
+    },
+    {
+      "name": "120-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:45:38.386358+00:00",
+      "elapsed_s": 117.594
+    },
+    {
+      "name": "121-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:45:39.086951+00:00",
+      "elapsed_s": 118.297
+    },
+    {
+      "name": "121-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:45:43.259771+00:00",
+      "elapsed_s": 122.469
+    },
+    {
+      "name": "122-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:45:43.939584+00:00",
+      "elapsed_s": 123.141
+    },
+    {
+      "name": "122-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:45:48.350918+00:00",
+      "elapsed_s": 127.563
+    },
+    {
+      "name": "123-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:45:49.071475+00:00",
+      "elapsed_s": 128.282
+    },
+    {
+      "name": "123-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:45:53.262878+00:00",
+      "elapsed_s": 132.469
+    },
+    {
+      "name": "124-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:45:54.040408+00:00",
+      "elapsed_s": 133.25
+    },
+    {
+      "name": "124-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:45:58.291404+00:00",
+      "elapsed_s": 137.5
+    },
+    {
+      "name": "125-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:45:58.998940+00:00",
+      "elapsed_s": 138.203
+    },
+    {
+      "name": "125-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:46:03.227154+00:00",
+      "elapsed_s": 142.438
+    },
+    {
+      "name": "126-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:46:04.023120+00:00",
+      "elapsed_s": 143.235
+    },
+    {
+      "name": "126-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:46:08.366803+00:00",
+      "elapsed_s": 147.563
+    },
+    {
+      "name": "127-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:46:09.121150+00:00",
+      "elapsed_s": 148.328
+    },
+    {
+      "name": "127-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:46:13.445427+00:00",
+      "elapsed_s": 152.657
+    },
+    {
+      "name": "128-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:46:14.225818+00:00",
+      "elapsed_s": 153.422
+    },
+    {
+      "name": "128-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:46:18.591336+00:00",
+      "elapsed_s": 157.797
+    },
+    {
+      "name": "129-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:46:19.318129+00:00",
+      "elapsed_s": 158.516
+    },
+    {
+      "name": "129-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:46:23.565363+00:00",
+      "elapsed_s": 162.766
+    },
+    {
+      "name": "130-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:46:24.306006+00:00",
+      "elapsed_s": 163.516
+    },
+    {
+      "name": "130-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:46:28.610169+00:00",
+      "elapsed_s": 167.813
+    },
+    {
+      "name": "131-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:46:29.330556+00:00",
+      "elapsed_s": 168.532
+    },
+    {
+      "name": "131-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:46:33.459793+00:00",
+      "elapsed_s": 172.657
+    },
+    {
+      "name": "132-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:46:34.115065+00:00",
+      "elapsed_s": 173.313
+    },
+    {
+      "name": "132-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:46:38.268807+00:00",
+      "elapsed_s": 177.469
+    },
+    {
+      "name": "133-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:46:38.987532+00:00",
+      "elapsed_s": 178.188
+    },
+    {
+      "name": "133-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:46:43.116493+00:00",
+      "elapsed_s": 182.313
+    },
+    {
+      "name": "134-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:46:43.787615+00:00",
+      "elapsed_s": 182.985
+    },
+    {
+      "name": "134-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:46:47.972852+00:00",
+      "elapsed_s": 187.172
+    },
+    {
+      "name": "135-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:46:48.691457+00:00",
+      "elapsed_s": 187.891
+    },
+    {
+      "name": "135-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:46:52.885163+00:00",
+      "elapsed_s": 192.094
+    },
+    {
+      "name": "136-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:46:53.747886+00:00",
+      "elapsed_s": 192.953
+    },
+    {
+      "name": "136-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:46:59.648284+00:00",
+      "elapsed_s": 198.86
+    },
+    {
+      "name": "137-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:47:00.410034+00:00",
+      "elapsed_s": 199.61
+    },
+    {
+      "name": "137-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:47:05.562978+00:00",
+      "elapsed_s": 204.766
+    },
+    {
+      "name": "138-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:47:06.537937+00:00",
+      "elapsed_s": 205.735
+    },
+    {
+      "name": "138-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:47:11.090630+00:00",
+      "elapsed_s": 210.297
+    },
+    {
+      "name": "139-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:47:12.096513+00:00",
+      "elapsed_s": 211.297
+    },
+    {
+      "name": "139-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:47:16.907847+00:00",
+      "elapsed_s": 216.11
+    },
+    {
+      "name": "140-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:47:17.720038+00:00",
+      "elapsed_s": 216.922
+    },
+    {
+      "name": "140-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:47:22.517151+00:00",
+      "elapsed_s": 221.719
+    },
+    {
+      "name": "141-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:47:23.356343+00:00",
+      "elapsed_s": 222.563
+    },
+    {
+      "name": "141-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:47:28.367887+00:00",
+      "elapsed_s": 227.578
+    },
+    {
+      "name": "142-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:47:29.331440+00:00",
+      "elapsed_s": 228.532
+    },
+    {
+      "name": "142-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:47:34.729010+00:00",
+      "elapsed_s": 233.938
+    },
+    {
+      "name": "143-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:47:35.583738+00:00",
+      "elapsed_s": 234.782
+    },
+    {
+      "name": "143-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:47:40.591878+00:00",
+      "elapsed_s": 239.797
+    },
+    {
+      "name": "144-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:47:41.556624+00:00",
+      "elapsed_s": 240.766
+    },
+    {
+      "name": "144-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:47:46.757384+00:00",
+      "elapsed_s": 245.953
+    },
+    {
+      "name": "145-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:47:47.607901+00:00",
+      "elapsed_s": 246.813
+    },
+    {
+      "name": "145-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:47:51.662025+00:00",
+      "elapsed_s": 250.86
+    },
+    {
+      "name": "146-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:47:52.233961+00:00",
+      "elapsed_s": 251.438
+    },
+    {
+      "name": "146-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:47:55.423233+00:00",
+      "elapsed_s": 254.625
+    },
+    {
+      "name": "147-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:47:55.931781+00:00",
+      "elapsed_s": 255.141
+    },
+    {
+      "name": "147-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:47:59.121551+00:00",
+      "elapsed_s": 258.328
+    },
+    {
+      "name": "148-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:47:59.652081+00:00",
+      "elapsed_s": 258.86
+    },
+    {
+      "name": "148-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:48:02.698946+00:00",
+      "elapsed_s": 261.907
+    },
+    {
+      "name": "149-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:48:03.218217+00:00",
+      "elapsed_s": 262.422
+    },
+    {
+      "name": "149-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:48:06.276825+00:00",
+      "elapsed_s": 265.485
+    },
+    {
+      "name": "150-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:48:06.780632+00:00",
+      "elapsed_s": 265.985
+    },
+    {
+      "name": "150-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:48:09.829120+00:00",
+      "elapsed_s": 269.032
+    },
+    {
+      "name": "151-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:48:10.371766+00:00",
+      "elapsed_s": 269.578
+    },
+    {
+      "name": "151-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:48:13.424352+00:00",
+      "elapsed_s": 272.625
+    },
+    {
+      "name": "152-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:48:13.989904+00:00",
+      "elapsed_s": 273.188
+    },
+    {
+      "name": "152-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:48:17.046639+00:00",
+      "elapsed_s": 276.25
+    },
+    {
+      "name": "153-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:48:17.505848+00:00",
+      "elapsed_s": 276.703
+    },
+    {
+      "name": "153-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:48:20.494469+00:00",
+      "elapsed_s": 279.703
+    },
+    {
+      "name": "154-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:48:21.010509+00:00",
+      "elapsed_s": 280.219
+    },
+    {
+      "name": "154-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:48:24.326798+00:00",
+      "elapsed_s": 283.532
+    },
+    {
+      "name": "155-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:48:24.905430+00:00",
+      "elapsed_s": 284.11
+    },
+    {
+      "name": "155-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:48:28.219771+00:00",
+      "elapsed_s": 287.422
+    },
+    {
+      "name": "156-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:48:28.727355+00:00",
+      "elapsed_s": 287.938
+    },
+    {
+      "name": "156-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:48:31.851550+00:00",
+      "elapsed_s": 291.063
+    },
+    {
+      "name": "157-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:48:32.359332+00:00",
+      "elapsed_s": 291.563
+    },
+    {
+      "name": "157-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:48:35.449450+00:00",
+      "elapsed_s": 294.657
+    },
+    {
+      "name": "158-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:48:35.959912+00:00",
+      "elapsed_s": 295.157
+    },
+    {
+      "name": "158-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:48:39.142854+00:00",
+      "elapsed_s": 298.344
+    },
+    {
+      "name": "159-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:48:39.648979+00:00",
+      "elapsed_s": 298.86
+    },
+    {
+      "name": "159-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:48:42.813397+00:00",
+      "elapsed_s": 302.016
+    },
+    {
+      "name": "160-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:48:43.339625+00:00",
+      "elapsed_s": 302.547
+    },
+    {
+      "name": "160-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:48:46.370009+00:00",
+      "elapsed_s": 305.578
+    },
+    {
+      "name": "161-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:48:46.882490+00:00",
+      "elapsed_s": 306.094
+    },
+    {
+      "name": "161-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:48:49.923821+00:00",
+      "elapsed_s": 309.125
+    },
+    {
+      "name": "162-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:48:50.407564+00:00",
+      "elapsed_s": 309.61
+    },
+    {
+      "name": "162-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:48:53.424271+00:00",
+      "elapsed_s": 312.625
+    },
+    {
+      "name": "163-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:48:53.917215+00:00",
+      "elapsed_s": 313.125
+    },
+    {
+      "name": "163-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:48:56.876283+00:00",
+      "elapsed_s": 316.078
+    },
+    {
+      "name": "164-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:48:57.336813+00:00",
+      "elapsed_s": 316.547
+    },
+    {
+      "name": "164-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:49:00.352619+00:00",
+      "elapsed_s": 319.563
+    },
+    {
+      "name": "165-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:49:00.837637+00:00",
+      "elapsed_s": 320.047
+    },
+    {
+      "name": "165-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:49:03.831217+00:00",
+      "elapsed_s": 323.032
+    },
+    {
+      "name": "166-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:49:04.353968+00:00",
+      "elapsed_s": 323.563
+    },
+    {
+      "name": "166-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:49:07.406241+00:00",
+      "elapsed_s": 326.61
+    },
+    {
+      "name": "167-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:49:07.862539+00:00",
+      "elapsed_s": 327.063
+    },
+    {
+      "name": "167-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:49:10.892488+00:00",
+      "elapsed_s": 330.094
+    },
+    {
+      "name": "168-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:49:11.387626+00:00",
+      "elapsed_s": 330.594
+    },
+    {
+      "name": "168-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:49:14.384287+00:00",
+      "elapsed_s": 333.594
+    },
+    {
+      "name": "169-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:49:14.836005+00:00",
+      "elapsed_s": 334.047
+    },
+    {
+      "name": "169-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:49:17.779777+00:00",
+      "elapsed_s": 336.985
+    },
+    {
+      "name": "170-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:49:18.274008+00:00",
+      "elapsed_s": 337.485
+    },
+    {
+      "name": "170-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:49:21.262502+00:00",
+      "elapsed_s": 340.469
+    },
+    {
+      "name": "171-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:49:21.740441+00:00",
+      "elapsed_s": 340.938
+    },
+    {
+      "name": "171-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:49:24.674557+00:00",
+      "elapsed_s": 343.875
+    },
+    {
+      "name": "172-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:49:25.140152+00:00",
+      "elapsed_s": 344.344
+    },
+    {
+      "name": "172-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:49:28.148955+00:00",
+      "elapsed_s": 347.36
+    },
+    {
+      "name": "173-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:49:28.664190+00:00",
+      "elapsed_s": 347.875
+    },
+    {
+      "name": "173-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:49:31.576090+00:00",
+      "elapsed_s": 350.782
+    },
+    {
+      "name": "174-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:49:32.113891+00:00",
+      "elapsed_s": 351.313
+    },
+    {
+      "name": "174-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:49:35.103495+00:00",
+      "elapsed_s": 354.313
+    },
+    {
+      "name": "175-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:49:35.569161+00:00",
+      "elapsed_s": 354.766
+    },
+    {
+      "name": "175-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:49:38.550096+00:00",
+      "elapsed_s": 357.75
+    },
+    {
+      "name": "176-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:49:39.032769+00:00",
+      "elapsed_s": 358.235
+    },
+    {
+      "name": "176-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:49:42.087089+00:00",
+      "elapsed_s": 361.297
+    },
+    {
+      "name": "177-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:49:42.574868+00:00",
+      "elapsed_s": 361.782
+    },
+    {
+      "name": "177-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:49:45.580501+00:00",
+      "elapsed_s": 364.782
+    },
+    {
+      "name": "178-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:49:46.070395+00:00",
+      "elapsed_s": 365.282
+    },
+    {
+      "name": "178-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:49:49.039691+00:00",
+      "elapsed_s": 368.25
+    },
+    {
+      "name": "179-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:49:49.518867+00:00",
+      "elapsed_s": 368.719
+    },
+    {
+      "name": "179-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:49:52.499943+00:00",
+      "elapsed_s": 371.703
+    },
+    {
+      "name": "180-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:49:52.974253+00:00",
+      "elapsed_s": 372.172
+    },
+    {
+      "name": "180-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:49:55.942854+00:00",
+      "elapsed_s": 375.141
+    },
+    {
+      "name": "181-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:49:56.466131+00:00",
+      "elapsed_s": 375.672
+    },
+    {
+      "name": "181-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:49:59.586925+00:00",
+      "elapsed_s": 378.797
+    },
+    {
+      "name": "182-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:50:00.175369+00:00",
+      "elapsed_s": 379.375
+    },
+    {
+      "name": "182-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:50:03.391020+00:00",
+      "elapsed_s": 382.594
+    },
+    {
+      "name": "183-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:50:03.911383+00:00",
+      "elapsed_s": 383.11
+    },
+    {
+      "name": "183-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:50:07.115219+00:00",
+      "elapsed_s": 386.313
+    },
+    {
+      "name": "184-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:50:07.611781+00:00",
+      "elapsed_s": 386.813
+    },
+    {
+      "name": "184-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:50:10.592833+00:00",
+      "elapsed_s": 389.797
+    },
+    {
+      "name": "185-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:50:11.081260+00:00",
+      "elapsed_s": 390.282
+    },
+    {
+      "name": "185-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:50:14.042848+00:00",
+      "elapsed_s": 393.25
+    },
+    {
+      "name": "186-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:50:14.547150+00:00",
+      "elapsed_s": 393.75
+    },
+    {
+      "name": "186-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:50:17.460211+00:00",
+      "elapsed_s": 396.657
+    },
+    {
+      "name": "187-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:50:17.955513+00:00",
+      "elapsed_s": 397.157
+    },
+    {
+      "name": "187-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:50:20.939067+00:00",
+      "elapsed_s": 400.141
+    },
+    {
+      "name": "188-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:50:21.402364+00:00",
+      "elapsed_s": 400.61
+    },
+    {
+      "name": "188-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:50:24.364766+00:00",
+      "elapsed_s": 403.563
+    },
+    {
+      "name": "189-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:50:24.862835+00:00",
+      "elapsed_s": 404.063
+    },
+    {
+      "name": "189-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:50:27.725005+00:00",
+      "elapsed_s": 406.922
+    },
+    {
+      "name": "190-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:50:28.236582+00:00",
+      "elapsed_s": 407.438
+    },
+    {
+      "name": "190-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:50:31.078947+00:00",
+      "elapsed_s": 410.282
+    },
+    {
+      "name": "191-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:50:31.519649+00:00",
+      "elapsed_s": 410.719
+    },
+    {
+      "name": "191-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:50:34.399296+00:00",
+      "elapsed_s": 413.61
+    },
+    {
+      "name": "192-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:50:34.849596+00:00",
+      "elapsed_s": 414.047
+    },
+    {
+      "name": "192-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:50:37.718190+00:00",
+      "elapsed_s": 416.922
+    },
+    {
+      "name": "193-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:50:38.173101+00:00",
+      "elapsed_s": 417.375
+    },
+    {
+      "name": "193-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:50:41.015647+00:00",
+      "elapsed_s": 420.219
+    },
+    {
+      "name": "194-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:50:41.481531+00:00",
+      "elapsed_s": 420.688
+    },
+    {
+      "name": "194-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:50:44.358362+00:00",
+      "elapsed_s": 423.563
+    },
+    {
+      "name": "195-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:50:44.829803+00:00",
+      "elapsed_s": 424.032
+    },
+    {
+      "name": "195-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:50:47.854387+00:00",
+      "elapsed_s": 427.063
+    },
+    {
+      "name": "196-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:50:48.335173+00:00",
+      "elapsed_s": 427.532
+    },
+    {
+      "name": "196-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:50:51.324709+00:00",
+      "elapsed_s": 430.532
+    },
+    {
+      "name": "197-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:50:51.793724+00:00",
+      "elapsed_s": 431.0
+    },
+    {
+      "name": "197-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:50:54.721247+00:00",
+      "elapsed_s": 433.922
+    },
+    {
+      "name": "198-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:50:55.188833+00:00",
+      "elapsed_s": 434.391
+    },
+    {
+      "name": "198-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:50:58.048292+00:00",
+      "elapsed_s": 437.25
+    },
+    {
+      "name": "199-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:50:58.527863+00:00",
+      "elapsed_s": 437.735
+    },
+    {
+      "name": "199-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:51:01.475645+00:00",
+      "elapsed_s": 440.672
+    },
+    {
+      "name": "200-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:51:02.015848+00:00",
+      "elapsed_s": 441.219
+    },
+    {
+      "name": "200-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:51:04.992793+00:00",
+      "elapsed_s": 444.203
+    },
+    {
+      "name": "201-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:51:05.455169+00:00",
+      "elapsed_s": 444.657
+    },
+    {
+      "name": "201-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:51:08.346809+00:00",
+      "elapsed_s": 447.547
+    },
+    {
+      "name": "202-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:51:08.815861+00:00",
+      "elapsed_s": 448.016
+    },
+    {
+      "name": "202-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:51:12.977385+00:00",
+      "elapsed_s": 452.188
+    },
+    {
+      "name": "203-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:51:13.791258+00:00",
+      "elapsed_s": 453.0
+    },
+    {
+      "name": "203-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:51:17.968085+00:00",
+      "elapsed_s": 457.172
+    },
+    {
+      "name": "204-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:51:18.643911+00:00",
+      "elapsed_s": 457.844
+    },
+    {
+      "name": "204-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:51:22.788240+00:00",
+      "elapsed_s": 461.985
+    },
+    {
+      "name": "205-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:51:23.468111+00:00",
+      "elapsed_s": 462.672
+    },
+    {
+      "name": "205-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:51:27.747091+00:00",
+      "elapsed_s": 466.953
+    },
+    {
+      "name": "206-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:51:28.371551+00:00",
+      "elapsed_s": 467.578
+    },
+    {
+      "name": "206-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:51:32.882462+00:00",
+      "elapsed_s": 472.094
+    },
+    {
+      "name": "207-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:51:33.670396+00:00",
+      "elapsed_s": 472.875
+    },
+    {
+      "name": "207-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:51:38.445293+00:00",
+      "elapsed_s": 477.657
+    },
+    {
+      "name": "208-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:51:39.256350+00:00",
+      "elapsed_s": 478.453
+    },
+    {
+      "name": "208-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:51:44.041254+00:00",
+      "elapsed_s": 483.25
+    },
+    {
+      "name": "209-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:51:44.797847+00:00",
+      "elapsed_s": 484.0
+    },
+    {
+      "name": "209-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:51:49.554983+00:00",
+      "elapsed_s": 488.766
+    },
+    {
+      "name": "210-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:51:50.334309+00:00",
+      "elapsed_s": 489.532
+    },
+    {
+      "name": "210-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:51:54.946330+00:00",
+      "elapsed_s": 494.157
+    },
+    {
+      "name": "211-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:51:55.693014+00:00",
+      "elapsed_s": 494.891
+    },
+    {
+      "name": "211-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:52:00.297780+00:00",
+      "elapsed_s": 499.5
+    },
+    {
+      "name": "212-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:52:01.037217+00:00",
+      "elapsed_s": 500.235
+    },
+    {
+      "name": "212-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:52:05.655742+00:00",
+      "elapsed_s": 504.86
+    },
+    {
+      "name": "213-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:52:06.443131+00:00",
+      "elapsed_s": 505.641
+    },
+    {
+      "name": "213-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:52:11.020550+00:00",
+      "elapsed_s": 510.219
+    },
+    {
+      "name": "214-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:52:11.794331+00:00",
+      "elapsed_s": 511.0
+    },
+    {
+      "name": "214-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:52:16.486240+00:00",
+      "elapsed_s": 515.688
+    },
+    {
+      "name": "215-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:52:17.297395+00:00",
+      "elapsed_s": 516.5
+    },
+    {
+      "name": "215-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:52:21.857446+00:00",
+      "elapsed_s": 521.063
+    },
+    {
+      "name": "216-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:52:22.674459+00:00",
+      "elapsed_s": 521.875
+    },
+    {
+      "name": "216-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:52:27.351981+00:00",
+      "elapsed_s": 526.563
+    },
+    {
+      "name": "217-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:52:28.148003+00:00",
+      "elapsed_s": 527.344
+    },
+    {
+      "name": "217-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:52:32.577677+00:00",
+      "elapsed_s": 531.782
+    },
+    {
+      "name": "218-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:52:33.306123+00:00",
+      "elapsed_s": 532.516
+    },
+    {
+      "name": "218-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:52:37.320107+00:00",
+      "elapsed_s": 536.532
+    },
+    {
+      "name": "219-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:52:37.833284+00:00",
+      "elapsed_s": 537.032
+    },
+    {
+      "name": "219-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:52:40.898283+00:00",
+      "elapsed_s": 540.11
+    },
+    {
+      "name": "220-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:52:41.408484+00:00",
+      "elapsed_s": 540.61
+    },
+    {
+      "name": "220-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:52:44.485474+00:00",
+      "elapsed_s": 543.688
+    },
+    {
+      "name": "221-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:52:44.976861+00:00",
+      "elapsed_s": 544.188
+    },
+    {
+      "name": "221-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:52:48.005836+00:00",
+      "elapsed_s": 547.203
+    },
+    {
+      "name": "222-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:52:48.501259+00:00",
+      "elapsed_s": 547.703
+    },
+    {
+      "name": "222-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:52:51.503498+00:00",
+      "elapsed_s": 550.703
+    },
+    {
+      "name": "223-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:52:51.971387+00:00",
+      "elapsed_s": 551.172
+    },
+    {
+      "name": "223-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:52:55.002651+00:00",
+      "elapsed_s": 554.203
+    },
+    {
+      "name": "224-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:52:55.522920+00:00",
+      "elapsed_s": 554.719
+    },
+    {
+      "name": "224-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:52:58.466066+00:00",
+      "elapsed_s": 557.672
+    },
+    {
+      "name": "225-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:52:58.973195+00:00",
+      "elapsed_s": 558.172
+    },
+    {
+      "name": "225-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:53:01.934290+00:00",
+      "elapsed_s": 561.141
+    },
+    {
+      "name": "226-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:53:02.417269+00:00",
+      "elapsed_s": 561.625
+    },
+    {
+      "name": "226-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:53:05.385814+00:00",
+      "elapsed_s": 564.594
+    },
+    {
+      "name": "227-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:53:05.893119+00:00",
+      "elapsed_s": 565.094
+    },
+    {
+      "name": "227-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:53:08.861582+00:00",
+      "elapsed_s": 568.063
+    },
+    {
+      "name": "228-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:53:09.356999+00:00",
+      "elapsed_s": 568.563
+    },
+    {
+      "name": "228-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:53:12.329718+00:00",
+      "elapsed_s": 571.532
+    },
+    {
+      "name": "229-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:53:12.820329+00:00",
+      "elapsed_s": 572.032
+    },
+    {
+      "name": "229-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:53:15.771661+00:00",
+      "elapsed_s": 574.969
+    },
+    {
+      "name": "230-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:53:16.269129+00:00",
+      "elapsed_s": 575.469
+    },
+    {
+      "name": "230-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:53:19.288665+00:00",
+      "elapsed_s": 578.485
+    },
+    {
+      "name": "231-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:53:19.788860+00:00",
+      "elapsed_s": 579.0
+    },
+    {
+      "name": "231-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:53:22.773494+00:00",
+      "elapsed_s": 581.985
+    },
+    {
+      "name": "232-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:53:23.235398+00:00",
+      "elapsed_s": 582.438
+    },
+    {
+      "name": "232-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:53:26.152537+00:00",
+      "elapsed_s": 585.36
+    },
+    {
+      "name": "233-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:53:26.639794+00:00",
+      "elapsed_s": 585.844
+    },
+    {
+      "name": "233-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:53:29.666155+00:00",
+      "elapsed_s": 588.875
+    },
+    {
+      "name": "234-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:53:30.203400+00:00",
+      "elapsed_s": 589.407
+    },
+    {
+      "name": "234-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:53:33.313486+00:00",
+      "elapsed_s": 592.516
+    },
+    {
+      "name": "235-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:53:33.815832+00:00",
+      "elapsed_s": 593.016
+    },
+    {
+      "name": "235-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:53:36.919907+00:00",
+      "elapsed_s": 596.125
+    },
+    {
+      "name": "236-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:53:37.429359+00:00",
+      "elapsed_s": 596.641
+    },
+    {
+      "name": "236-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:53:40.519631+00:00",
+      "elapsed_s": 599.719
+    },
+    {
+      "name": "237-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:53:41.059066+00:00",
+      "elapsed_s": 600.266
+    },
+    {
+      "name": "237-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:53:44.075122+00:00",
+      "elapsed_s": 603.282
+    },
+    {
+      "name": "238-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:53:44.534898+00:00",
+      "elapsed_s": 603.735
+    },
+    {
+      "name": "238-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:53:47.532570+00:00",
+      "elapsed_s": 606.735
+    },
+    {
+      "name": "239-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:53:48.015456+00:00",
+      "elapsed_s": 607.219
+    },
+    {
+      "name": "239-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:53:50.926966+00:00",
+      "elapsed_s": 610.125
+    },
+    {
+      "name": "240-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:53:51.400568+00:00",
+      "elapsed_s": 610.61
+    },
+    {
+      "name": "240-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:53:54.329877+00:00",
+      "elapsed_s": 613.532
+    },
+    {
+      "name": "241-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:53:54.831437+00:00",
+      "elapsed_s": 614.032
+    },
+    {
+      "name": "241-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:53:57.850290+00:00",
+      "elapsed_s": 617.047
+    },
+    {
+      "name": "242-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:53:58.332554+00:00",
+      "elapsed_s": 617.532
+    },
+    {
+      "name": "242-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:54:01.285445+00:00",
+      "elapsed_s": 620.485
+    },
+    {
+      "name": "243-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:54:01.770437+00:00",
+      "elapsed_s": 620.969
+    },
+    {
+      "name": "243-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:54:04.737339+00:00",
+      "elapsed_s": 623.938
+    },
+    {
+      "name": "244-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:54:05.255945+00:00",
+      "elapsed_s": 624.453
+    },
+    {
+      "name": "244-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:54:08.229727+00:00",
+      "elapsed_s": 627.438
+    },
+    {
+      "name": "245-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:54:08.746768+00:00",
+      "elapsed_s": 627.953
+    },
+    {
+      "name": "245-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:54:11.743032+00:00",
+      "elapsed_s": 630.953
+    },
+    {
+      "name": "246-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:54:12.264026+00:00",
+      "elapsed_s": 631.469
+    },
+    {
+      "name": "246-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:54:15.234182+00:00",
+      "elapsed_s": 634.438
+    },
+    {
+      "name": "247-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:54:15.702733+00:00",
+      "elapsed_s": 634.907
+    },
+    {
+      "name": "247-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:54:18.653311+00:00",
+      "elapsed_s": 637.86
+    },
+    {
+      "name": "248-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:54:19.155195+00:00",
+      "elapsed_s": 638.36
+    },
+    {
+      "name": "248-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:54:22.051026+00:00",
+      "elapsed_s": 641.25
+    },
+    {
+      "name": "249-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:54:22.515464+00:00",
+      "elapsed_s": 641.719
+    },
+    {
+      "name": "249-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:54:25.486223+00:00",
+      "elapsed_s": 644.688
+    },
+    {
+      "name": "250-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:54:25.966911+00:00",
+      "elapsed_s": 645.172
+    },
+    {
+      "name": "250-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:54:28.845075+00:00",
+      "elapsed_s": 648.047
+    },
+    {
+      "name": "251-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:54:29.327977+00:00",
+      "elapsed_s": 648.532
+    },
+    {
+      "name": "251-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:54:32.313798+00:00",
+      "elapsed_s": 651.516
+    },
+    {
+      "name": "252-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:54:32.781808+00:00",
+      "elapsed_s": 651.985
+    },
+    {
+      "name": "252-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:54:35.774946+00:00",
+      "elapsed_s": 654.985
+    },
+    {
+      "name": "253-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:54:36.336428+00:00",
+      "elapsed_s": 655.547
+    },
+    {
+      "name": "253-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:54:39.219072+00:00",
+      "elapsed_s": 658.422
+    },
+    {
+      "name": "254-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:54:39.744027+00:00",
+      "elapsed_s": 658.953
+    },
+    {
+      "name": "254-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:54:42.557265+00:00",
+      "elapsed_s": 661.766
+    },
+    {
+      "name": "255-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:54:42.992701+00:00",
+      "elapsed_s": 662.203
+    },
+    {
+      "name": "255-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:54:45.895505+00:00",
+      "elapsed_s": 665.094
+    },
+    {
+      "name": "256-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:54:46.350041+00:00",
+      "elapsed_s": 665.547
+    },
+    {
+      "name": "256-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:54:49.262125+00:00",
+      "elapsed_s": 668.469
+    },
+    {
+      "name": "257-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:54:49.732083+00:00",
+      "elapsed_s": 668.938
+    },
+    {
+      "name": "257-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:54:52.661638+00:00",
+      "elapsed_s": 671.86
+    },
+    {
+      "name": "258-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:54:53.122702+00:00",
+      "elapsed_s": 672.328
+    },
+    {
+      "name": "258-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:54:56.084148+00:00",
+      "elapsed_s": 675.282
+    },
+    {
+      "name": "259-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:54:56.709145+00:00",
+      "elapsed_s": 675.907
+    },
+    {
+      "name": "259-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:54:59.721263+00:00",
+      "elapsed_s": 678.922
+    },
+    {
+      "name": "260-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:55:00.199620+00:00",
+      "elapsed_s": 679.407
+    },
+    {
+      "name": "260-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:55:03.241113+00:00",
+      "elapsed_s": 682.438
+    },
+    {
+      "name": "261-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:55:03.727294+00:00",
+      "elapsed_s": 682.938
+    },
+    {
+      "name": "261-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:55:06.643218+00:00",
+      "elapsed_s": 685.844
+    },
+    {
+      "name": "262-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:55:07.108888+00:00",
+      "elapsed_s": 686.313
+    },
+    {
+      "name": "262-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:55:09.962419+00:00",
+      "elapsed_s": 689.172
+    },
+    {
+      "name": "263-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:55:10.422595+00:00",
+      "elapsed_s": 689.625
+    },
+    {
+      "name": "263-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:55:13.371301+00:00",
+      "elapsed_s": 692.578
+    },
+    {
+      "name": "264-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:55:13.861026+00:00",
+      "elapsed_s": 693.063
+    },
+    {
+      "name": "264-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:55:16.875650+00:00",
+      "elapsed_s": 696.078
+    },
+    {
+      "name": "265-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:55:17.375942+00:00",
+      "elapsed_s": 696.578
+    },
+    {
+      "name": "265-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:55:20.312833+00:00",
+      "elapsed_s": 699.516
+    },
+    {
+      "name": "266-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:55:20.781717+00:00",
+      "elapsed_s": 699.985
+    },
+    {
+      "name": "266-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:55:23.679922+00:00",
+      "elapsed_s": 702.891
+    },
+    {
+      "name": "267-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:55:24.177351+00:00",
+      "elapsed_s": 703.375
+    },
+    {
+      "name": "267-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:55:27.310824+00:00",
+      "elapsed_s": 706.516
+    },
+    {
+      "name": "268-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:55:27.836192+00:00",
+      "elapsed_s": 707.047
+    },
+    {
+      "name": "268-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:55:31.014102+00:00",
+      "elapsed_s": 710.219
+    },
+    {
+      "name": "269-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:55:31.576564+00:00",
+      "elapsed_s": 710.782
+    },
+    {
+      "name": "269-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:55:34.657524+00:00",
+      "elapsed_s": 713.86
+    },
+    {
+      "name": "270-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:55:35.162166+00:00",
+      "elapsed_s": 714.36
+    },
+    {
+      "name": "270-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:55:38.366360+00:00",
+      "elapsed_s": 717.563
+    },
+    {
+      "name": "271-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:55:38.900347+00:00",
+      "elapsed_s": 718.11
+    },
+    {
+      "name": "271-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:55:42.018463+00:00",
+      "elapsed_s": 721.219
+    },
+    {
+      "name": "272-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:55:42.560751+00:00",
+      "elapsed_s": 721.766
+    },
+    {
+      "name": "272-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:55:45.620218+00:00",
+      "elapsed_s": 724.828
+    },
+    {
+      "name": "273-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:55:46.144116+00:00",
+      "elapsed_s": 725.344
+    },
+    {
+      "name": "273-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:55:49.267961+00:00",
+      "elapsed_s": 728.469
+    },
+    {
+      "name": "274-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:55:49.751765+00:00",
+      "elapsed_s": 728.953
+    },
+    {
+      "name": "274-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:55:52.968533+00:00",
+      "elapsed_s": 732.172
+    },
+    {
+      "name": "275-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:55:53.489906+00:00",
+      "elapsed_s": 732.688
+    },
+    {
+      "name": "275-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:55:56.579364+00:00",
+      "elapsed_s": 735.782
+    },
+    {
+      "name": "276-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:55:57.079612+00:00",
+      "elapsed_s": 736.282
+    },
+    {
+      "name": "276-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:56:00.174563+00:00",
+      "elapsed_s": 739.375
+    },
+    {
+      "name": "277-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:56:00.718667+00:00",
+      "elapsed_s": 739.922
+    },
+    {
+      "name": "277-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:56:04.000658+00:00",
+      "elapsed_s": 743.203
+    },
+    {
+      "name": "278-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:56:04.543848+00:00",
+      "elapsed_s": 743.75
+    },
+    {
+      "name": "278-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:56:07.811923+00:00",
+      "elapsed_s": 747.016
+    },
+    {
+      "name": "279-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:56:08.312537+00:00",
+      "elapsed_s": 747.516
+    },
+    {
+      "name": "279-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:56:11.595935+00:00",
+      "elapsed_s": 750.797
+    },
+    {
+      "name": "280-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:56:12.143918+00:00",
+      "elapsed_s": 751.344
+    },
+    {
+      "name": "280-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:56:15.406319+00:00",
+      "elapsed_s": 754.61
+    },
+    {
+      "name": "281-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:56:15.929606+00:00",
+      "elapsed_s": 755.141
+    },
+    {
+      "name": "281-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:56:19.043743+00:00",
+      "elapsed_s": 758.25
+    },
+    {
+      "name": "282-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:56:19.549421+00:00",
+      "elapsed_s": 758.75
+    },
+    {
+      "name": "282-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:56:22.715778+00:00",
+      "elapsed_s": 761.922
+    },
+    {
+      "name": "283-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:56:23.222278+00:00",
+      "elapsed_s": 762.422
+    },
+    {
+      "name": "283-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:56:26.379285+00:00",
+      "elapsed_s": 765.578
+    },
+    {
+      "name": "284-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:56:26.946254+00:00",
+      "elapsed_s": 766.157
+    },
+    {
+      "name": "284-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:56:30.076439+00:00",
+      "elapsed_s": 769.282
+    },
+    {
+      "name": "285-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:56:30.574415+00:00",
+      "elapsed_s": 769.782
+    },
+    {
+      "name": "285-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:56:33.478524+00:00",
+      "elapsed_s": 772.688
+    },
+    {
+      "name": "286-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:56:33.951703+00:00",
+      "elapsed_s": 773.157
+    },
+    {
+      "name": "286-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:56:36.842390+00:00",
+      "elapsed_s": 776.047
+    },
+    {
+      "name": "287-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:56:37.327695+00:00",
+      "elapsed_s": 776.532
+    },
+    {
+      "name": "287-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:56:40.222591+00:00",
+      "elapsed_s": 779.422
+    },
+    {
+      "name": "288-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:56:40.711331+00:00",
+      "elapsed_s": 779.922
+    },
+    {
+      "name": "288-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:56:43.751852+00:00",
+      "elapsed_s": 782.953
+    },
+    {
+      "name": "289-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:56:44.456270+00:00",
+      "elapsed_s": 783.657
+    },
+    {
+      "name": "289-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:56:49.157953+00:00",
+      "elapsed_s": 788.36
+    },
+    {
+      "name": "290-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:56:49.884254+00:00",
+      "elapsed_s": 789.094
+    },
+    {
+      "name": "290-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:56:54.186668+00:00",
+      "elapsed_s": 793.391
+    },
+    {
+      "name": "291-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:56:54.924760+00:00",
+      "elapsed_s": 794.125
+    },
+    {
+      "name": "291-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:56:59.113581+00:00",
+      "elapsed_s": 798.313
+    },
+    {
+      "name": "292-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:56:59.827651+00:00",
+      "elapsed_s": 799.032
+    },
+    {
+      "name": "292-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:57:04.134205+00:00",
+      "elapsed_s": 803.344
+    },
+    {
+      "name": "293-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:57:04.817071+00:00",
+      "elapsed_s": 804.016
+    },
+    {
+      "name": "293-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:57:09.133630+00:00",
+      "elapsed_s": 808.344
+    },
+    {
+      "name": "294-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:57:09.796357+00:00",
+      "elapsed_s": 809.0
+    },
+    {
+      "name": "294-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:57:14.199837+00:00",
+      "elapsed_s": 813.407
+    },
+    {
+      "name": "295-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:57:14.892387+00:00",
+      "elapsed_s": 814.094
+    },
+    {
+      "name": "295-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:57:19.176460+00:00",
+      "elapsed_s": 818.375
+    },
+    {
+      "name": "296-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:57:19.824638+00:00",
+      "elapsed_s": 819.032
+    },
+    {
+      "name": "296-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:57:24.061080+00:00",
+      "elapsed_s": 823.266
+    },
+    {
+      "name": "297-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:57:24.810354+00:00",
+      "elapsed_s": 824.016
+    },
+    {
+      "name": "297-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:57:29.254593+00:00",
+      "elapsed_s": 828.453
+    },
+    {
+      "name": "298-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:57:29.917680+00:00",
+      "elapsed_s": 829.125
+    },
+    {
+      "name": "298-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:57:34.264188+00:00",
+      "elapsed_s": 833.469
+    },
+    {
+      "name": "299-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:57:35.010494+00:00",
+      "elapsed_s": 834.219
+    },
+    {
+      "name": "299-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:57:39.666368+00:00",
+      "elapsed_s": 838.875
+    },
+    {
+      "name": "300-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:57:40.430625+00:00",
+      "elapsed_s": 839.641
+    },
+    {
+      "name": "300-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:57:44.887519+00:00",
+      "elapsed_s": 844.094
+    },
+    {
+      "name": "301-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:57:45.635423+00:00",
+      "elapsed_s": 844.844
+    },
+    {
+      "name": "301-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:57:50.267679+00:00",
+      "elapsed_s": 849.469
+    },
+    {
+      "name": "302-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:57:51.050199+00:00",
+      "elapsed_s": 850.25
+    },
+    {
+      "name": "302-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:57:55.703602+00:00",
+      "elapsed_s": 854.907
+    },
+    {
+      "name": "303-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:57:56.529896+00:00",
+      "elapsed_s": 855.735
+    },
+    {
+      "name": "303-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:58:01.274101+00:00",
+      "elapsed_s": 860.485
+    },
+    {
+      "name": "304-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:58:02.068762+00:00",
+      "elapsed_s": 861.266
+    },
+    {
+      "name": "304-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:58:06.762633+00:00",
+      "elapsed_s": 865.969
+    },
+    {
+      "name": "305-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:58:07.595430+00:00",
+      "elapsed_s": 866.797
+    },
+    {
+      "name": "305-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:58:12.191733+00:00",
+      "elapsed_s": 871.391
+    },
+    {
+      "name": "306-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:58:12.986533+00:00",
+      "elapsed_s": 872.188
+    },
+    {
+      "name": "306-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:58:17.519288+00:00",
+      "elapsed_s": 876.719
+    },
+    {
+      "name": "307-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:58:18.318169+00:00",
+      "elapsed_s": 877.516
+    },
+    {
+      "name": "307-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:58:23.021675+00:00",
+      "elapsed_s": 882.219
+    },
+    {
+      "name": "308-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:58:23.763448+00:00",
+      "elapsed_s": 882.969
+    },
+    {
+      "name": "308-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:58:28.329373+00:00",
+      "elapsed_s": 887.532
+    },
+    {
+      "name": "309-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:58:29.096494+00:00",
+      "elapsed_s": 888.297
+    },
+    {
+      "name": "309-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:58:33.654542+00:00",
+      "elapsed_s": 892.86
+    },
+    {
+      "name": "310-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:58:34.349923+00:00",
+      "elapsed_s": 893.547
+    },
+    {
+      "name": "310-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:58:38.692237+00:00",
+      "elapsed_s": 897.891
+    },
+    {
+      "name": "311-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:58:39.416786+00:00",
+      "elapsed_s": 898.625
+    },
+    {
+      "name": "311-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:58:43.824352+00:00",
+      "elapsed_s": 903.032
+    },
+    {
+      "name": "312-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:58:44.601299+00:00",
+      "elapsed_s": 903.813
+    },
+    {
+      "name": "312-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:58:48.908975+00:00",
+      "elapsed_s": 908.11
+    },
+    {
+      "name": "313-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:58:49.534695+00:00",
+      "elapsed_s": 908.735
+    },
+    {
+      "name": "313-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:58:53.512967+00:00",
+      "elapsed_s": 912.719
+    },
+    {
+      "name": "314-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:58:54.248783+00:00",
+      "elapsed_s": 913.453
+    },
+    {
+      "name": "314-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:58:58.506657+00:00",
+      "elapsed_s": 917.703
+    },
+    {
+      "name": "315-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:58:59.113940+00:00",
+      "elapsed_s": 918.313
+    },
+    {
+      "name": "315-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:59:03.241938+00:00",
+      "elapsed_s": 922.453
+    },
+    {
+      "name": "316-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:59:03.883314+00:00",
+      "elapsed_s": 923.094
+    },
+    {
+      "name": "316-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:59:08.076462+00:00",
+      "elapsed_s": 927.282
+    },
+    {
+      "name": "317-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:59:08.805504+00:00",
+      "elapsed_s": 928.016
+    },
+    {
+      "name": "317-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:59:13.040260+00:00",
+      "elapsed_s": 932.25
+    },
+    {
+      "name": "318-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:59:13.695909+00:00",
+      "elapsed_s": 932.907
+    },
+    {
+      "name": "318-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:59:18.072299+00:00",
+      "elapsed_s": 937.282
+    },
+    {
+      "name": "319-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:59:18.759780+00:00",
+      "elapsed_s": 937.969
+    },
+    {
+      "name": "319-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:59:22.845631+00:00",
+      "elapsed_s": 942.047
+    },
+    {
+      "name": "320-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:59:23.531018+00:00",
+      "elapsed_s": 942.735
+    },
+    {
+      "name": "320-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:59:27.758599+00:00",
+      "elapsed_s": 946.969
+    },
+    {
+      "name": "321-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:59:28.424772+00:00",
+      "elapsed_s": 947.625
+    },
+    {
+      "name": "321-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:59:32.560437+00:00",
+      "elapsed_s": 951.766
+    },
+    {
+      "name": "322-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:59:33.317161+00:00",
+      "elapsed_s": 952.516
+    },
+    {
+      "name": "322-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:59:37.947098+00:00",
+      "elapsed_s": 957.157
+    },
+    {
+      "name": "323-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:59:38.725545+00:00",
+      "elapsed_s": 957.922
+    },
+    {
+      "name": "323-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:59:43.552617+00:00",
+      "elapsed_s": 962.75
+    },
+    {
+      "name": "324-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:59:44.367705+00:00",
+      "elapsed_s": 963.578
+    },
+    {
+      "name": "324-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:59:49.216572+00:00",
+      "elapsed_s": 968.422
+    },
+    {
+      "name": "325-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:59:50.041037+00:00",
+      "elapsed_s": 969.25
+    },
+    {
+      "name": "325-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:59:54.802212+00:00",
+      "elapsed_s": 974.0
+    },
+    {
+      "name": "326-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T08:59:55.610700+00:00",
+      "elapsed_s": 974.813
+    },
+    {
+      "name": "326-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:00:00.387519+00:00",
+      "elapsed_s": 979.594
+    },
+    {
+      "name": "327-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:00:01.180715+00:00",
+      "elapsed_s": 980.391
+    },
+    {
+      "name": "327-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:00:06.026030+00:00",
+      "elapsed_s": 985.235
+    },
+    {
+      "name": "328-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:00:06.865053+00:00",
+      "elapsed_s": 986.063
+    },
+    {
+      "name": "328-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:00:11.547735+00:00",
+      "elapsed_s": 990.75
+    },
+    {
+      "name": "329-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:00:12.363480+00:00",
+      "elapsed_s": 991.563
+    },
+    {
+      "name": "329-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:00:17.134883+00:00",
+      "elapsed_s": 996.344
+    },
+    {
+      "name": "330-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:00:17.984248+00:00",
+      "elapsed_s": 997.188
+    },
+    {
+      "name": "330-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:00:22.753407+00:00",
+      "elapsed_s": 1001.953
+    },
+    {
+      "name": "331-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:00:23.563767+00:00",
+      "elapsed_s": 1002.766
+    },
+    {
+      "name": "331-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:00:28.486716+00:00",
+      "elapsed_s": 1007.688
+    },
+    {
+      "name": "332-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:00:29.311298+00:00",
+      "elapsed_s": 1008.516
+    },
+    {
+      "name": "332-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:00:34.140756+00:00",
+      "elapsed_s": 1013.344
+    },
+    {
+      "name": "333-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:00:35.023601+00:00",
+      "elapsed_s": 1014.235
+    },
+    {
+      "name": "333-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:00:39.811586+00:00",
+      "elapsed_s": 1019.016
+    },
+    {
+      "name": "334-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:00:40.622417+00:00",
+      "elapsed_s": 1019.828
+    },
+    {
+      "name": "334-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:00:45.244193+00:00",
+      "elapsed_s": 1024.453
+    },
+    {
+      "name": "335-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:00:46.065945+00:00",
+      "elapsed_s": 1025.266
+    },
+    {
+      "name": "335-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:00:50.631326+00:00",
+      "elapsed_s": 1029.828
+    },
+    {
+      "name": "336-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:00:51.418459+00:00",
+      "elapsed_s": 1030.625
+    },
+    {
+      "name": "336-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:00:55.919760+00:00",
+      "elapsed_s": 1035.125
+    },
+    {
+      "name": "337-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:00:56.672930+00:00",
+      "elapsed_s": 1035.875
+    },
+    {
+      "name": "337-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:01:01.340475+00:00",
+      "elapsed_s": 1040.547
+    },
+    {
+      "name": "338-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:01:02.158648+00:00",
+      "elapsed_s": 1041.36
+    },
+    {
+      "name": "338-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:01:06.559747+00:00",
+      "elapsed_s": 1045.766
+    },
+    {
+      "name": "339-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:01:07.279244+00:00",
+      "elapsed_s": 1046.485
+    },
+    {
+      "name": "339-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:01:11.787305+00:00",
+      "elapsed_s": 1050.985
+    },
+    {
+      "name": "340-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:01:12.559361+00:00",
+      "elapsed_s": 1051.766
+    },
+    {
+      "name": "340-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:01:17.011184+00:00",
+      "elapsed_s": 1056.219
+    },
+    {
+      "name": "341-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:01:17.747144+00:00",
+      "elapsed_s": 1056.953
+    },
+    {
+      "name": "341-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:01:22.250290+00:00",
+      "elapsed_s": 1061.453
+    },
+    {
+      "name": "342-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:01:22.988984+00:00",
+      "elapsed_s": 1062.188
+    },
+    {
+      "name": "342-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:01:27.418508+00:00",
+      "elapsed_s": 1066.625
+    },
+    {
+      "name": "343-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:01:28.156286+00:00",
+      "elapsed_s": 1067.36
+    },
+    {
+      "name": "343-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:01:32.615756+00:00",
+      "elapsed_s": 1071.813
+    },
+    {
+      "name": "344-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:01:33.330166+00:00",
+      "elapsed_s": 1072.532
+    },
+    {
+      "name": "344-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:01:37.950765+00:00",
+      "elapsed_s": 1077.157
+    },
+    {
+      "name": "345-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:01:38.814255+00:00",
+      "elapsed_s": 1078.016
+    },
+    {
+      "name": "345-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:01:43.360673+00:00",
+      "elapsed_s": 1082.563
+    },
+    {
+      "name": "346-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:01:44.123903+00:00",
+      "elapsed_s": 1083.328
+    },
+    {
+      "name": "346-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:01:48.654890+00:00",
+      "elapsed_s": 1087.86
+    },
+    {
+      "name": "347-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:01:49.396292+00:00",
+      "elapsed_s": 1088.594
+    },
+    {
+      "name": "347-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:01:53.888588+00:00",
+      "elapsed_s": 1093.094
+    },
+    {
+      "name": "348-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:01:54.662073+00:00",
+      "elapsed_s": 1093.86
+    },
+    {
+      "name": "348-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:01:59.131136+00:00",
+      "elapsed_s": 1098.328
+    },
+    {
+      "name": "349-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:01:59.915947+00:00",
+      "elapsed_s": 1099.125
+    },
+    {
+      "name": "349-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:02:04.415252+00:00",
+      "elapsed_s": 1103.625
+    },
+    {
+      "name": "350-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:02:05.208013+00:00",
+      "elapsed_s": 1104.407
+    },
+    {
+      "name": "350-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:02:09.814124+00:00",
+      "elapsed_s": 1109.016
+    },
+    {
+      "name": "351-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:02:10.555050+00:00",
+      "elapsed_s": 1109.766
+    },
+    {
+      "name": "351-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:02:15.049105+00:00",
+      "elapsed_s": 1114.25
+    },
+    {
+      "name": "352-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:02:15.843178+00:00",
+      "elapsed_s": 1115.047
+    },
+    {
+      "name": "352-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:02:20.365284+00:00",
+      "elapsed_s": 1119.563
+    },
+    {
+      "name": "353-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:02:21.132208+00:00",
+      "elapsed_s": 1120.328
+    },
+    {
+      "name": "353-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:02:25.626932+00:00",
+      "elapsed_s": 1124.828
+    },
+    {
+      "name": "354-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:02:26.339371+00:00",
+      "elapsed_s": 1125.547
+    },
+    {
+      "name": "354-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:02:30.868284+00:00",
+      "elapsed_s": 1130.078
+    },
+    {
+      "name": "355-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:02:31.645036+00:00",
+      "elapsed_s": 1130.844
+    },
+    {
+      "name": "355-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:02:36.219728+00:00",
+      "elapsed_s": 1135.422
+    },
+    {
+      "name": "356-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:02:36.930504+00:00",
+      "elapsed_s": 1136.141
+    },
+    {
+      "name": "356-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:02:41.192626+00:00",
+      "elapsed_s": 1140.391
+    },
+    {
+      "name": "357-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:02:41.897271+00:00",
+      "elapsed_s": 1141.094
+    },
+    {
+      "name": "357-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:02:46.123728+00:00",
+      "elapsed_s": 1145.328
+    },
+    {
+      "name": "358-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:02:46.816791+00:00",
+      "elapsed_s": 1146.016
+    },
+    {
+      "name": "358-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:02:51.325347+00:00",
+      "elapsed_s": 1150.532
+    },
+    {
+      "name": "359-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:02:52.071853+00:00",
+      "elapsed_s": 1151.282
+    },
+    {
+      "name": "359-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:02:56.418036+00:00",
+      "elapsed_s": 1155.625
+    },
+    {
+      "name": "360-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:02:57.132816+00:00",
+      "elapsed_s": 1156.344
+    },
+    {
+      "name": "360-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:03:01.592915+00:00",
+      "elapsed_s": 1160.797
+    },
+    {
+      "name": "361-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:03:02.260928+00:00",
+      "elapsed_s": 1161.469
+    },
+    {
+      "name": "361-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:03:06.669789+00:00",
+      "elapsed_s": 1165.875
+    },
+    {
+      "name": "362-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:03:07.425189+00:00",
+      "elapsed_s": 1166.625
+    },
+    {
+      "name": "362-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:03:11.562818+00:00",
+      "elapsed_s": 1170.766
+    },
+    {
+      "name": "363-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:03:12.276950+00:00",
+      "elapsed_s": 1171.485
+    },
+    {
+      "name": "363-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:03:16.448453+00:00",
+      "elapsed_s": 1175.657
+    },
+    {
+      "name": "364-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:03:17.078278+00:00",
+      "elapsed_s": 1176.282
+    },
+    {
+      "name": "364-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:03:21.116086+00:00",
+      "elapsed_s": 1180.313
+    },
+    {
+      "name": "365-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:03:21.830890+00:00",
+      "elapsed_s": 1181.032
+    },
+    {
+      "name": "365-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:03:26.441853+00:00",
+      "elapsed_s": 1185.641
+    },
+    {
+      "name": "366-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:03:27.171794+00:00",
+      "elapsed_s": 1186.375
+    },
+    {
+      "name": "366-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:03:31.726591+00:00",
+      "elapsed_s": 1190.938
+    },
+    {
+      "name": "367-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:03:32.432261+00:00",
+      "elapsed_s": 1191.641
+    },
+    {
+      "name": "367-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:03:37.093188+00:00",
+      "elapsed_s": 1196.297
+    },
+    {
+      "name": "368-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:03:37.885871+00:00",
+      "elapsed_s": 1197.094
+    },
+    {
+      "name": "368-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:03:42.626811+00:00",
+      "elapsed_s": 1201.828
+    },
+    {
+      "name": "369-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:03:43.429602+00:00",
+      "elapsed_s": 1202.641
+    },
+    {
+      "name": "369-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:03:48.168443+00:00",
+      "elapsed_s": 1207.375
+    },
+    {
+      "name": "370-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:03:48.995933+00:00",
+      "elapsed_s": 1208.203
+    },
+    {
+      "name": "370-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:03:53.567175+00:00",
+      "elapsed_s": 1212.766
+    },
+    {
+      "name": "371-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:03:54.335944+00:00",
+      "elapsed_s": 1213.547
+    },
+    {
+      "name": "371-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:03:58.940897+00:00",
+      "elapsed_s": 1218.141
+    },
+    {
+      "name": "372-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:03:59.716024+00:00",
+      "elapsed_s": 1218.922
+    },
+    {
+      "name": "372-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:04:04.306504+00:00",
+      "elapsed_s": 1223.516
+    },
+    {
+      "name": "373-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:04:05.080478+00:00",
+      "elapsed_s": 1224.282
+    },
+    {
+      "name": "373-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:04:09.861805+00:00",
+      "elapsed_s": 1229.063
+    },
+    {
+      "name": "374-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:04:10.647146+00:00",
+      "elapsed_s": 1229.844
+    },
+    {
+      "name": "374-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:04:15.388615+00:00",
+      "elapsed_s": 1234.594
+    },
+    {
+      "name": "375-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:04:16.186920+00:00",
+      "elapsed_s": 1235.391
+    },
+    {
+      "name": "375-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:04:20.935998+00:00",
+      "elapsed_s": 1240.141
+    },
+    {
+      "name": "376-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:04:21.749625+00:00",
+      "elapsed_s": 1240.953
+    },
+    {
+      "name": "376-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:04:26.404911+00:00",
+      "elapsed_s": 1245.61
+    },
+    {
+      "name": "377-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:04:27.137174+00:00",
+      "elapsed_s": 1246.344
+    },
+    {
+      "name": "377-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:04:31.786621+00:00",
+      "elapsed_s": 1250.985
+    },
+    {
+      "name": "378-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:04:32.526862+00:00",
+      "elapsed_s": 1251.735
+    },
+    {
+      "name": "378-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:04:37.159233+00:00",
+      "elapsed_s": 1256.36
+    },
+    {
+      "name": "379-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:04:37.881802+00:00",
+      "elapsed_s": 1257.078
+    },
+    {
+      "name": "379-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:04:42.073060+00:00",
+      "elapsed_s": 1261.282
+    },
+    {
+      "name": "380-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:04:42.768601+00:00",
+      "elapsed_s": 1261.969
+    },
+    {
+      "name": "380-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:04:46.904984+00:00",
+      "elapsed_s": 1266.11
+    },
+    {
+      "name": "381-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:04:47.632061+00:00",
+      "elapsed_s": 1266.828
+    },
+    {
+      "name": "381-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:04:51.882285+00:00",
+      "elapsed_s": 1271.078
+    },
+    {
+      "name": "382-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:04:52.560190+00:00",
+      "elapsed_s": 1271.766
+    },
+    {
+      "name": "382-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:04:56.854570+00:00",
+      "elapsed_s": 1276.063
+    },
+    {
+      "name": "383-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:04:57.544562+00:00",
+      "elapsed_s": 1276.75
+    },
+    {
+      "name": "383-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:05:01.760713+00:00",
+      "elapsed_s": 1280.969
+    },
+    {
+      "name": "384-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:05:02.434384+00:00",
+      "elapsed_s": 1281.641
+    },
+    {
+      "name": "384-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:05:06.633933+00:00",
+      "elapsed_s": 1285.844
+    },
+    {
+      "name": "385-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:05:07.329508+00:00",
+      "elapsed_s": 1286.532
+    },
+    {
+      "name": "385-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:05:11.513646+00:00",
+      "elapsed_s": 1290.719
+    },
+    {
+      "name": "386-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:05:12.173180+00:00",
+      "elapsed_s": 1291.375
+    },
+    {
+      "name": "386-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:05:16.409706+00:00",
+      "elapsed_s": 1295.61
+    },
+    {
+      "name": "387-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:05:17.075685+00:00",
+      "elapsed_s": 1296.282
+    },
+    {
+      "name": "387-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:05:21.340888+00:00",
+      "elapsed_s": 1300.547
+    },
+    {
+      "name": "388-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:05:22.014277+00:00",
+      "elapsed_s": 1301.219
+    },
+    {
+      "name": "388-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:05:26.158498+00:00",
+      "elapsed_s": 1305.36
+    },
+    {
+      "name": "389-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:05:26.854703+00:00",
+      "elapsed_s": 1306.063
+    },
+    {
+      "name": "389-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:05:31.210838+00:00",
+      "elapsed_s": 1310.422
+    },
+    {
+      "name": "390-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:05:31.976259+00:00",
+      "elapsed_s": 1311.188
+    },
+    {
+      "name": "390-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:05:36.432043+00:00",
+      "elapsed_s": 1315.641
+    },
+    {
+      "name": "391-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:05:37.151663+00:00",
+      "elapsed_s": 1316.36
+    },
+    {
+      "name": "391-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:05:41.648983+00:00",
+      "elapsed_s": 1320.86
+    },
+    {
+      "name": "392-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:05:42.452856+00:00",
+      "elapsed_s": 1321.657
+    },
+    {
+      "name": "392-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:05:47.174738+00:00",
+      "elapsed_s": 1326.375
+    },
+    {
+      "name": "393-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:05:48.014556+00:00",
+      "elapsed_s": 1327.219
+    },
+    {
+      "name": "393-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:05:52.906905+00:00",
+      "elapsed_s": 1332.11
+    },
+    {
+      "name": "394-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:05:53.777971+00:00",
+      "elapsed_s": 1332.985
+    },
+    {
+      "name": "394-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:05:58.600154+00:00",
+      "elapsed_s": 1337.797
+    },
+    {
+      "name": "395-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:05:59.415472+00:00",
+      "elapsed_s": 1338.625
+    },
+    {
+      "name": "395-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:06:04.314695+00:00",
+      "elapsed_s": 1343.516
+    },
+    {
+      "name": "396-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:06:05.101087+00:00",
+      "elapsed_s": 1344.297
+    },
+    {
+      "name": "396-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:06:10.081096+00:00",
+      "elapsed_s": 1349.282
+    },
+    {
+      "name": "397-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:06:10.862924+00:00",
+      "elapsed_s": 1350.063
+    },
+    {
+      "name": "397-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:06:15.490759+00:00",
+      "elapsed_s": 1354.688
+    },
+    {
+      "name": "398-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:06:16.212598+00:00",
+      "elapsed_s": 1355.422
+    },
+    {
+      "name": "398-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:06:20.747807+00:00",
+      "elapsed_s": 1359.953
+    },
+    {
+      "name": "399-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:06:21.543730+00:00",
+      "elapsed_s": 1360.75
+    },
+    {
+      "name": "399-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:06:26.133428+00:00",
+      "elapsed_s": 1365.344
+    },
+    {
+      "name": "400-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:06:26.914875+00:00",
+      "elapsed_s": 1366.125
+    },
+    {
+      "name": "400-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:06:31.521994+00:00",
+      "elapsed_s": 1370.719
+    },
+    {
+      "name": "401-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:06:32.347092+00:00",
+      "elapsed_s": 1371.547
+    },
+    {
+      "name": "401-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:06:36.959689+00:00",
+      "elapsed_s": 1376.157
+    },
+    {
+      "name": "402-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:06:37.684134+00:00",
+      "elapsed_s": 1376.891
+    },
+    {
+      "name": "402-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:06:41.937876+00:00",
+      "elapsed_s": 1381.141
+    },
+    {
+      "name": "403-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:06:42.588919+00:00",
+      "elapsed_s": 1381.797
+    },
+    {
+      "name": "403-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:06:46.931905+00:00",
+      "elapsed_s": 1386.141
+    },
+    {
+      "name": "404-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:06:47.636849+00:00",
+      "elapsed_s": 1386.844
+    },
+    {
+      "name": "404-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:06:51.891219+00:00",
+      "elapsed_s": 1391.094
+    },
+    {
+      "name": "405-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:06:52.583393+00:00",
+      "elapsed_s": 1391.782
+    },
+    {
+      "name": "405-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:06:56.914283+00:00",
+      "elapsed_s": 1396.125
+    },
+    {
+      "name": "406-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:06:57.661460+00:00",
+      "elapsed_s": 1396.86
+    },
+    {
+      "name": "406-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:07:01.841535+00:00",
+      "elapsed_s": 1401.047
+    },
+    {
+      "name": "407-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:07:02.486683+00:00",
+      "elapsed_s": 1401.688
+    },
+    {
+      "name": "407-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:07:06.818680+00:00",
+      "elapsed_s": 1406.016
+    },
+    {
+      "name": "408-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:07:07.534404+00:00",
+      "elapsed_s": 1406.735
+    },
+    {
+      "name": "408-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:07:11.769714+00:00",
+      "elapsed_s": 1410.969
+    },
+    {
+      "name": "409-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:07:12.454502+00:00",
+      "elapsed_s": 1411.657
+    },
+    {
+      "name": "409-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:07:16.646032+00:00",
+      "elapsed_s": 1415.844
+    },
+    {
+      "name": "410-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:07:17.351643+00:00",
+      "elapsed_s": 1416.563
+    },
+    {
+      "name": "410-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:07:21.655844+00:00",
+      "elapsed_s": 1420.86
+    },
+    {
+      "name": "411-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:07:22.342637+00:00",
+      "elapsed_s": 1421.547
+    },
+    {
+      "name": "411-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:07:26.687364+00:00",
+      "elapsed_s": 1425.891
+    },
+    {
+      "name": "412-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:07:27.418244+00:00",
+      "elapsed_s": 1426.625
+    },
+    {
+      "name": "412-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:07:31.760903+00:00",
+      "elapsed_s": 1430.969
+    },
+    {
+      "name": "413-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:07:32.451388+00:00",
+      "elapsed_s": 1431.657
+    },
+    {
+      "name": "413-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:07:36.707180+00:00",
+      "elapsed_s": 1435.907
+    },
+    {
+      "name": "414-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:07:37.472064+00:00",
+      "elapsed_s": 1436.672
+    },
+    {
+      "name": "414-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:07:42.019385+00:00",
+      "elapsed_s": 1441.219
+    },
+    {
+      "name": "415-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:07:42.811532+00:00",
+      "elapsed_s": 1442.016
+    },
+    {
+      "name": "415-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:07:47.405448+00:00",
+      "elapsed_s": 1446.61
+    },
+    {
+      "name": "416-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:07:48.150862+00:00",
+      "elapsed_s": 1447.36
+    },
+    {
+      "name": "416-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:07:52.656029+00:00",
+      "elapsed_s": 1451.86
+    },
+    {
+      "name": "417-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:07:53.383246+00:00",
+      "elapsed_s": 1452.594
+    },
+    {
+      "name": "417-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:07:57.983173+00:00",
+      "elapsed_s": 1457.188
+    },
+    {
+      "name": "418-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:07:58.745060+00:00",
+      "elapsed_s": 1457.953
+    },
+    {
+      "name": "418-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:08:03.373751+00:00",
+      "elapsed_s": 1462.578
+    },
+    {
+      "name": "419-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:08:04.198046+00:00",
+      "elapsed_s": 1463.407
+    },
+    {
+      "name": "419-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:08:08.779513+00:00",
+      "elapsed_s": 1467.985
+    },
+    {
+      "name": "420-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:08:09.588800+00:00",
+      "elapsed_s": 1468.797
+    },
+    {
+      "name": "420-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:08:14.337554+00:00",
+      "elapsed_s": 1473.547
+    },
+    {
+      "name": "421-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:08:15.083374+00:00",
+      "elapsed_s": 1474.282
+    },
+    {
+      "name": "421-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:08:19.626332+00:00",
+      "elapsed_s": 1478.828
+    },
+    {
+      "name": "422-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:08:20.408439+00:00",
+      "elapsed_s": 1479.61
+    },
+    {
+      "name": "422-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:08:25.090233+00:00",
+      "elapsed_s": 1484.297
+    },
+    {
+      "name": "423-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:08:25.873163+00:00",
+      "elapsed_s": 1485.078
+    },
+    {
+      "name": "423-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:08:30.343420+00:00",
+      "elapsed_s": 1489.547
+    },
+    {
+      "name": "424-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:08:31.163753+00:00",
+      "elapsed_s": 1490.375
+    },
+    {
+      "name": "424-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:08:35.737807+00:00",
+      "elapsed_s": 1494.938
+    },
+    {
+      "name": "425-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:08:36.468388+00:00",
+      "elapsed_s": 1495.672
+    },
+    {
+      "name": "425-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:08:40.772411+00:00",
+      "elapsed_s": 1499.969
+    },
+    {
+      "name": "426-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:08:41.463807+00:00",
+      "elapsed_s": 1500.672
+    },
+    {
+      "name": "426-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:08:45.722403+00:00",
+      "elapsed_s": 1504.922
+    },
+    {
+      "name": "427-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:08:46.414507+00:00",
+      "elapsed_s": 1505.625
+    },
+    {
+      "name": "427-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:08:50.681826+00:00",
+      "elapsed_s": 1509.891
+    },
+    {
+      "name": "428-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:08:51.354477+00:00",
+      "elapsed_s": 1510.563
+    },
+    {
+      "name": "428-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:08:55.635783+00:00",
+      "elapsed_s": 1514.844
+    },
+    {
+      "name": "429-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:08:56.352857+00:00",
+      "elapsed_s": 1515.563
+    },
+    {
+      "name": "429-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:09:00.783527+00:00",
+      "elapsed_s": 1519.985
+    },
+    {
+      "name": "430-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:09:01.450740+00:00",
+      "elapsed_s": 1520.657
+    },
+    {
+      "name": "430-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:09:05.007193+00:00",
+      "elapsed_s": 1524.203
+    },
+    {
+      "name": "431-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:09:05.546068+00:00",
+      "elapsed_s": 1524.75
+    },
+    {
+      "name": "431-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:09:08.669195+00:00",
+      "elapsed_s": 1527.875
+    },
+    {
+      "name": "432-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:09:09.175418+00:00",
+      "elapsed_s": 1528.375
+    },
+    {
+      "name": "432-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:09:12.203705+00:00",
+      "elapsed_s": 1531.407
+    },
+    {
+      "name": "433-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:09:12.973177+00:00",
+      "elapsed_s": 1532.172
+    },
+    {
+      "name": "433-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:09:17.882437+00:00",
+      "elapsed_s": 1537.094
+    },
+    {
+      "name": "434-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:09:18.673815+00:00",
+      "elapsed_s": 1537.875
+    },
+    {
+      "name": "434-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:09:23.433349+00:00",
+      "elapsed_s": 1542.641
+    },
+    {
+      "name": "435-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:09:24.253449+00:00",
+      "elapsed_s": 1543.453
+    },
+    {
+      "name": "435-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:09:29.073504+00:00",
+      "elapsed_s": 1548.282
+    },
+    {
+      "name": "436-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:09:29.858821+00:00",
+      "elapsed_s": 1549.063
+    },
+    {
+      "name": "436-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:09:34.376218+00:00",
+      "elapsed_s": 1553.578
+    },
+    {
+      "name": "437-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:09:35.130041+00:00",
+      "elapsed_s": 1554.328
+    },
+    {
+      "name": "437-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:09:39.589735+00:00",
+      "elapsed_s": 1558.797
+    },
+    {
+      "name": "438-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:09:40.389176+00:00",
+      "elapsed_s": 1559.594
+    },
+    {
+      "name": "438-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:09:45.247373+00:00",
+      "elapsed_s": 1564.453
+    },
+    {
+      "name": "439-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:09:46.096975+00:00",
+      "elapsed_s": 1565.297
+    },
+    {
+      "name": "439-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:09:50.985407+00:00",
+      "elapsed_s": 1570.188
+    },
+    {
+      "name": "440-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:09:51.870221+00:00",
+      "elapsed_s": 1571.078
+    },
+    {
+      "name": "440-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:09:56.849987+00:00",
+      "elapsed_s": 1576.047
+    },
+    {
+      "name": "441-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:09:57.748799+00:00",
+      "elapsed_s": 1576.953
+    },
+    {
+      "name": "441-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:10:02.604883+00:00",
+      "elapsed_s": 1581.813
+    },
+    {
+      "name": "442-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:10:03.410516+00:00",
+      "elapsed_s": 1582.61
+    },
+    {
+      "name": "442-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:10:08.033518+00:00",
+      "elapsed_s": 1587.235
+    },
+    {
+      "name": "443-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:10:08.790476+00:00",
+      "elapsed_s": 1588.0
+    },
+    {
+      "name": "443-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:10:13.388004+00:00",
+      "elapsed_s": 1592.594
+    },
+    {
+      "name": "444-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:10:14.221197+00:00",
+      "elapsed_s": 1593.422
+    },
+    {
+      "name": "444-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:10:18.807052+00:00",
+      "elapsed_s": 1598.016
+    },
+    {
+      "name": "445-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:10:19.537774+00:00",
+      "elapsed_s": 1598.735
+    },
+    {
+      "name": "445-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:10:24.226904+00:00",
+      "elapsed_s": 1603.438
+    },
+    {
+      "name": "446-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:10:25.003587+00:00",
+      "elapsed_s": 1604.203
+    },
+    {
+      "name": "446-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:10:29.491337+00:00",
+      "elapsed_s": 1608.688
+    },
+    {
+      "name": "447-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:10:30.257963+00:00",
+      "elapsed_s": 1609.469
+    },
+    {
+      "name": "447-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:10:34.960775+00:00",
+      "elapsed_s": 1614.172
+    },
+    {
+      "name": "448-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:10:35.700991+00:00",
+      "elapsed_s": 1614.907
+    },
+    {
+      "name": "448-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:10:40.189890+00:00",
+      "elapsed_s": 1619.391
+    },
+    {
+      "name": "449-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:10:40.910759+00:00",
+      "elapsed_s": 1620.11
+    },
+    {
+      "name": "449-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:10:45.138330+00:00",
+      "elapsed_s": 1624.344
+    },
+    {
+      "name": "450-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:10:45.811143+00:00",
+      "elapsed_s": 1625.016
+    },
+    {
+      "name": "450-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:10:50.107598+00:00",
+      "elapsed_s": 1629.313
+    },
+    {
+      "name": "451-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:10:50.792060+00:00",
+      "elapsed_s": 1630.0
+    },
+    {
+      "name": "451-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:10:55.067717+00:00",
+      "elapsed_s": 1634.266
+    },
+    {
+      "name": "452-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:10:55.756885+00:00",
+      "elapsed_s": 1634.953
+    },
+    {
+      "name": "452-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:11:00.121372+00:00",
+      "elapsed_s": 1639.328
+    },
+    {
+      "name": "453-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:11:00.884584+00:00",
+      "elapsed_s": 1640.094
+    },
+    {
+      "name": "453-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:11:05.180225+00:00",
+      "elapsed_s": 1644.391
+    },
+    {
+      "name": "454-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:11:05.916628+00:00",
+      "elapsed_s": 1645.125
+    },
+    {
+      "name": "454-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:11:10.207150+00:00",
+      "elapsed_s": 1649.407
+    },
+    {
+      "name": "455-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:11:10.933896+00:00",
+      "elapsed_s": 1650.141
+    },
+    {
+      "name": "455-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:11:15.277692+00:00",
+      "elapsed_s": 1654.485
+    },
+    {
+      "name": "456-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:11:16.045364+00:00",
+      "elapsed_s": 1655.25
+    },
+    {
+      "name": "456-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:11:20.630410+00:00",
+      "elapsed_s": 1659.828
+    },
+    {
+      "name": "457-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:11:21.361209+00:00",
+      "elapsed_s": 1660.563
+    },
+    {
+      "name": "457-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:11:25.977908+00:00",
+      "elapsed_s": 1665.188
+    },
+    {
+      "name": "458-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:11:26.742893+00:00",
+      "elapsed_s": 1665.953
+    },
+    {
+      "name": "458-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:11:31.107088+00:00",
+      "elapsed_s": 1670.313
+    },
+    {
+      "name": "459-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:11:31.860839+00:00",
+      "elapsed_s": 1671.063
+    },
+    {
+      "name": "459-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:11:35.525404+00:00",
+      "elapsed_s": 1674.735
+    },
+    {
+      "name": "460-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:11:36.067388+00:00",
+      "elapsed_s": 1675.266
+    },
+    {
+      "name": "460-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:11:39.597118+00:00",
+      "elapsed_s": 1678.797
+    },
+    {
+      "name": "461-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:11:40.139067+00:00",
+      "elapsed_s": 1679.344
+    },
+    {
+      "name": "461-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:11:43.282922+00:00",
+      "elapsed_s": 1682.485
+    },
+    {
+      "name": "462-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:11:43.812362+00:00",
+      "elapsed_s": 1683.016
+    },
+    {
+      "name": "462-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:11:47.032462+00:00",
+      "elapsed_s": 1686.235
+    },
+    {
+      "name": "463-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:11:47.631341+00:00",
+      "elapsed_s": 1686.828
+    },
+    {
+      "name": "463-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:11:50.969635+00:00",
+      "elapsed_s": 1690.172
+    },
+    {
+      "name": "464-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:11:51.485332+00:00",
+      "elapsed_s": 1690.688
+    },
+    {
+      "name": "464-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:11:55.048775+00:00",
+      "elapsed_s": 1694.25
+    },
+    {
+      "name": "465-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T09:11:55.929951+00:00",
+      "elapsed_s": 1695.141
+    },
+    {
+      "name": "465-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T13:05:31.036230+00:00",
+      "elapsed_s": 1698.985
+    },
+    {
+      "name": "466-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T13:05:31.722245+00:00",
+      "elapsed_s": 1699.672
+    },
+    {
+      "name": "466-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T13:05:35.814169+00:00",
+      "elapsed_s": 1703.766
+    },
+    {
+      "name": "467-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T13:05:36.609119+00:00",
+      "elapsed_s": 1704.563
+    },
+    {
+      "name": "467-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T13:05:40.943212+00:00",
+      "elapsed_s": 1708.891
+    },
+    {
+      "name": "468-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T13:05:41.545377+00:00",
+      "elapsed_s": 1709.5
+    },
+    {
+      "name": "468-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T13:05:45.369059+00:00",
+      "elapsed_s": 1713.328
+    },
+    {
+      "name": "469-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T13:05:46.061300+00:00",
+      "elapsed_s": 1714.016
+    },
+    {
+      "name": "469-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T13:05:50.441103+00:00",
+      "elapsed_s": 1718.391
+    },
+    {
+      "name": "470-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T13:05:51.048524+00:00",
+      "elapsed_s": 1719.0
+    },
+    {
+      "name": "470-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T13:05:55.006496+00:00",
+      "elapsed_s": 1722.953
+    },
+    {
+      "name": "471-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T13:05:55.646464+00:00",
+      "elapsed_s": 1723.594
+    },
+    {
+      "name": "471-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T13:05:59.654860+00:00",
+      "elapsed_s": 1727.61
+    },
+    {
+      "name": "472-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T13:06:00.262685+00:00",
+      "elapsed_s": 1728.219
+    },
+    {
+      "name": "472-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T13:06:04.227591+00:00",
+      "elapsed_s": 1732.188
+    },
+    {
+      "name": "473-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T13:06:04.874949+00:00",
+      "elapsed_s": 1732.828
+    },
+    {
+      "name": "473-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T13:06:08.770410+00:00",
+      "elapsed_s": 1736.719
+    },
+    {
+      "name": "474-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T13:06:09.380168+00:00",
+      "elapsed_s": 1737.328
+    },
+    {
+      "name": "474-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T13:06:13.101289+00:00",
+      "elapsed_s": 1741.063
+    },
+    {
+      "name": "475-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T13:06:13.737338+00:00",
+      "elapsed_s": 1741.688
+    },
+    {
+      "name": "475-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T13:06:17.543646+00:00",
+      "elapsed_s": 1745.5
+    },
+    {
+      "name": "476-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T13:06:18.149974+00:00",
+      "elapsed_s": 1746.11
+    },
+    {
+      "name": "476-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T13:06:21.938814+00:00",
+      "elapsed_s": 1749.891
+    },
+    {
+      "name": "477-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T13:06:22.550561+00:00",
+      "elapsed_s": 1750.5
+    },
+    {
+      "name": "477-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T13:06:26.274728+00:00",
+      "elapsed_s": 1754.235
+    },
+    {
+      "name": "478-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T13:06:26.874113+00:00",
+      "elapsed_s": 1754.828
+    },
+    {
+      "name": "478-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T13:06:30.700036+00:00",
+      "elapsed_s": 1758.657
+    },
+    {
+      "name": "479-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T13:06:31.291996+00:00",
+      "elapsed_s": 1759.25
+    },
+    {
+      "name": "479-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T13:06:35.008905+00:00",
+      "elapsed_s": 1762.969
+    },
+    {
+      "name": "480-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T13:06:35.597715+00:00",
+      "elapsed_s": 1763.547
+    },
+    {
+      "name": "480-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T13:06:39.313863+00:00",
+      "elapsed_s": 1767.266
+    },
+    {
+      "name": "481-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T13:06:39.925895+00:00",
+      "elapsed_s": 1767.875
+    },
+    {
+      "name": "481-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T13:06:43.735630+00:00",
+      "elapsed_s": 1771.688
+    },
+    {
+      "name": "482-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T13:06:44.339916+00:00",
+      "elapsed_s": 1772.297
+    },
+    {
+      "name": "482-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T13:06:48.155224+00:00",
+      "elapsed_s": 1776.11
+    },
+    {
+      "name": "483-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T13:06:48.756708+00:00",
+      "elapsed_s": 1776.703
+    },
+    {
+      "name": "483-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T13:06:52.477969+00:00",
+      "elapsed_s": 1780.438
+    },
+    {
+      "name": "484-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T13:06:53.164732+00:00",
+      "elapsed_s": 1781.125
+    },
+    {
+      "name": "484-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T13:06:56.862001+00:00",
+      "elapsed_s": 1784.813
+    },
+    {
+      "name": "485-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T13:06:57.478864+00:00",
+      "elapsed_s": 1785.438
+    },
+    {
+      "name": "485-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T13:07:01.318597+00:00",
+      "elapsed_s": 1789.266
+    },
+    {
+      "name": "486-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T13:07:01.905808+00:00",
+      "elapsed_s": 1789.86
+    },
+    {
+      "name": "486-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T13:07:05.670892+00:00",
+      "elapsed_s": 1793.625
+    },
+    {
+      "name": "487-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T13:07:06.278635+00:00",
+      "elapsed_s": 1794.235
+    },
+    {
+      "name": "487-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T13:07:10.204613+00:00",
+      "elapsed_s": 1798.157
+    },
+    {
+      "name": "488-logistic",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T13:07:10.797054+00:00",
+      "elapsed_s": 1798.75
+    },
+    {
+      "name": "488-forest",
+      "fits": 15,
+      "target_measurements": 72,
+      "finished_utc": "2026-12-03T13:07:14.573421+00:00",
+      "elapsed_s": 1802.532
+    }
+  ],
+  "resumptions": [
+    {
+      "resumed_utc": "2026-12-03T13:05:27.179524+00:00",
+      "prior_completed_s": 1695.141,
+      "previous_block": "465-logistic"
+    }
+  ],
+  "completed_utc": "2026-12-03T13:07:14.584945+00:00",
+  "elapsed_s": 1802.532
+}

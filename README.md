@@ -4,6 +4,14 @@ Can we forecast how much accuracy a classifier will lose on a new dataset before
 
 ![Diagram showing source profiles and clean target signatures entering a forecast before the target is scored](assets/workflow.png)
 
+## What the 30-minute run found
+
+Across two sessions, the local CPU experiment recorded **30.04 active minutes** with **11,640 model fits** and **55,872 held-out corruption measurements**. On eight target datasets, similarity weighting produced 0.99% lower forecast error than equal weighting for logistic regression (MAE 7.631 versus 7.707 percentage points). The exploratory 95% family-cluster interval for the relative reduction was [-0.39%, 3.18%]. The primary result did not meet the specified decision rule. On eleven further datasets the saved bank’s similarity weights slightly increased average error for both classifiers. The results support retaining equal weighting as the reference.
+
+![Measured comparison of equal and similarity weighting on eight held-out datasets](assets/held-out-errors.png)
+
+[Full results and limitations](Timed%20research%20report.md) · [Executed replication notebook](Timed%20replication.ipynb) · [Per-dataset errors](replication/by_dataset.csv) · [Run log](replication/progress.json)
+
 ## Research log · 3 December 2026
 
 - **Pilot.** Four public datasets, five splits and nine corruption conditions. Choosing the nearest dataset produced 11.97 points of mean absolute forecast error. Averaging all source profiles gave 9.48. [Executed notebook](Research%20notebook.ipynb) · [Pilot report and prior work](Research%20report.md)
@@ -13,6 +21,8 @@ Can we forecast how much accuracy a classifier will lose on a new dataset before
 - **15-minute checkpoint.** Completed 211 paired splits, 6,330 classifier fits and 30,384 held-out corruption measurements.
 
 - **25-minute checkpoint.** Completed 326 paired splits, 9,780 classifier fits and 46,944 held-out corruption measurements.
+
+- **Completed at 18:37 IST.** Saved the measured profiles, forecasts, results figures and audit notebook for 388 complete seed pairs. The experiment resumed from its last completed checkpoint after an interruption. The separate external run added 22 classifier fits.
 
 ## How it works
 
@@ -34,6 +44,8 @@ python train_timed.py --seconds 1800 --out timed-run
 
 Dataset downloads use UCI's public API. The manifest records the dataset pages, DOI where available, raw-file hashes and exclusions. The timed run keeps raw data in a local cache. It trains only on the training rows and evaluates synthetic changes in serving inputs. The model and loss forecast both depend on the selected classifier and fault conditions.
 
+To reproduce exactly the published seed count on a different-speed machine, use `python train_timed.py --pairs 388 --out replay`. Aggregate that run with `python summarize.py replay reproduced-summary`. The [published records](replication/target_records.csv.gz) and notebook also support offline analysis without retraining. Run `python figures.py` to redraw the README and report images.
+
 ## Try the saved memory on your own table
 
 The [measured source bank](replication/source_bank.json) contains both classifiers' nine-condition profiles from seed 101. Supply a CSV with a header and only numeric training features. Remove labels and identifier columns. The forecast needs neither target labels nor a paid service.
@@ -51,6 +63,12 @@ The exact saved seed-101 bank was tested once on 11 further UCI tasks, with all 
 [Protocol recorded before evaluation](EXTERNAL_PROTOCOL.md) · [Individual task errors](external/by_dataset.csv) · [Eligibility](external/eligibility.csv) · [UCI credits](external/credits.json)
 
 To repeat this separate check, run `python external_check.py --out external-rerun`.
+
+## How much damage did the faults cause?
+
+![Observed balanced-accuracy losses for median replacement, resampling and spikes](assets/measured-damage.png)
+
+The curves average each target's measured drop across seeds and then give the eight targets equal weight. They show the damage a forecast is trying to predict.
 
 ## Dataset coverage
 
