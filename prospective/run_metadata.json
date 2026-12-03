@@ -1,0 +1,57 @@
+{
+  "budget_seconds_after_downloads": 1800,
+  "completed_utc": "2026-12-03T13:29:47.764488+00:00",
+  "elapsed_seconds": 2.234,
+  "eligible_dataset_count": 3,
+  "eligible_ids": [
+    193,
+    264,
+    229
+  ],
+  "forecast_file_unchanged_during_scoring": true,
+  "forecasts_saved_before_scoring_utc": "2026-12-03T13:29:46.291528+00:00",
+  "forecasts_sha256_after_scoring": "3a47fcb047593f44e0e42220c3b844d3b5a9e051678320af6333a6eb3f39bcbe",
+  "forecasts_sha256_before_scoring": "3a47fcb047593f44e0e42220c3b844d3b5a9e051678320af6333a6eb3f39bcbe",
+  "incomplete": [],
+  "packages": {
+    "numpy": "2.4.4",
+    "pandas": "3.0.3",
+    "requests": "2.33.1",
+    "scikit-learn": "1.9.0",
+    "threadpoolctl": "3.6.0"
+  },
+  "protocol_commits": [
+    "3ca4a37",
+    "6b30fe9"
+  ],
+  "protocol_sha256": "7af34331fae3b21917c4f867e07142d934ad08e15c6f1a921aa14aca0953a8e2",
+  "python": "3.12.7",
+  "scored_pairs": [
+    {
+      "id": 193,
+      "model": "logistic"
+    },
+    {
+      "id": 193,
+      "model": "forest"
+    },
+    {
+      "id": 264,
+      "model": "logistic"
+    },
+    {
+      "id": 264,
+      "model": "forest"
+    },
+    {
+      "id": 229,
+      "model": "logistic"
+    },
+    {
+      "id": 229,
+      "model": "forest"
+    }
+  ],
+  "started_utc": "2026-12-03T13:29:45.499951+00:00",
+  "status": "completed"
+}

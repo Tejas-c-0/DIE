@@ -1,0 +1,7 @@
+model,comparison,relative_mae_reduction_pct,ci95_lower_pct,ci95_upper_pct,dataset_count,family_count,interval_scope,resamples,bootstrap_seed
+forest,offset_vs_pool,18.384151279321813,7.019967943852645,54.37348787593277,3,3,exploratory; fewer than 10 families,10000,20261204
+forest,probe_match_vs_pool,17.296013435735436,10.841691026130585,39.23314039825442,3,3,exploratory; fewer than 10 families,10000,20261204
+forest,probe_match_vs_offset,-1.3332433107574815,-33.18322346557816,4.110262168946277,3,3,exploratory; fewer than 10 families,10000,20261204
+logistic,offset_vs_pool,24.110931609855314,-41.34352187550181,57.90208488761741,3,3,exploratory; fewer than 10 families,10000,20261204
+logistic,probe_match_vs_pool,17.47392433841073,-14.025574184369983,31.797975925795164,3,3,exploratory; fewer than 10 families,10000,20261204
+logistic,probe_match_vs_offset,-8.745669715332149,-62.00808019146784,19.32734329005472,3,3,exploratory; fewer than 10 families,10000,20261204

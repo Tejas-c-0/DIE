@@ -1,4 +1,5 @@
 .dataset-cache/
+.prospective-cache/
 __pycache__/
 *.pyc
 timed-run/

@@ -81,3 +81,19 @@ The pilot tested an established transfer strategy applied to vulnerability profi
 ## One-test follow-up
 
 Revealing the measured loss under 10% median replacement improved historical forecasts of the remaining eight conditions. A simple adjustment to the source average gave the lowest error on both panels for both classifiers. Matching sources by their response to the probe did less well. Probe and scoring measurements shared evaluation rows, so prospective validation remains open. [Results, limitations and reproduction](one_probe/README.md)
+
+## Prospective one-probe replication
+
+![Equal-task forecast error and measured time for the prospective run](prospective/forecast_error_timing.png)
+
+The pre-outcome protocol tested eight new UCI candidates, then four ordered replacements. Three datasets from three families passed the frozen row-support and numeric-data rules: Cardiotocography (`NSP`), EEG Eye State, and Skin Segmentation. The nine exclusions were Page Blocks Classification and Covertype (at least one class had fewer than 10 rows in a disjoint split after the fixed cap); Image Segmentation (the downloaded CSV had 210 rows, leaving too few rows per class per split); ILPD (the declared numeric feature `Gender` contained `Female`); Ozone Level Detection, Dermatology, and Horse Colic (missing values); Thyroid Disease (no UCI data URL); and Diabetes (no target metadata). No outcomes were used to select the panel, and no download or compute step failed. UCI reports no dataset-specific license for these records, so the repository stores fingerprints and metadata, not raw data.
+
+On the primary logistic model, the probe-offset MAE was **7.615** versus **10.034** points for the source mean, a 24.1% point reduction. Its family-bootstrap 95% interval was [-41.3%, 57.9%], with only three families; the predeclared minimum of four was not met, so the decision is **inconclusive**. Random-forest MAE fell from 11.197 to 9.139 points. Probe matching did not improve on the offset (8.281 versus 7.615 logistic; 9.261 versus 9.139 forest). The run therefore does not establish that one probe earns its cost, nor that source matching adds value.
+
+The fixed probe was the most damaging of all nine conditions in 1/6 dataset/model pairs. Selecting the most damaging next test from the forecasts identified it in 1/3 logistic and 2/3 forest pairs. Mean probe-measurement time was 0.0067 s (logistic) and 0.0203 s (forest), compared with 0.0281 s and 0.1082 s for the full nine-condition scoring suite; classifier fit time is reported separately.
+
+The local-CPU run used seed 20261203 for one 60/20/20 split per task, fixed independent probe/scoring masks, and the published seed-101 source bank; all 144 forecasts were saved and checksummed before scoring. The six dataset/model pairs completed in 2.2 seconds after downloads (download time excluded).
+
+Re-run with `python prospective.py --out prospective-rerun`; run the focused safeguards with `python -m unittest -v test_prospective`.
+
+Protocol: [PROSPECTIVE_PROTOCOL.md](PROSPECTIVE_PROTOCOL.md) · [Executed notebook](Prospective%20replication.ipynb) · [Runnable experiment](prospective.py) · [Dataset audit](prospective/dataset_audit.csv) · [Fingerprints](prospective/fingerprints.json) · [Saved forecasts](prospective/forecasts.csv) · [Scoring outcomes](prospective/outcomes.csv) · [Family uncertainty](prospective/uncertainty.csv) · [Per-dataset errors](prospective/by_dataset.csv) · [Timing](prospective/timing.csv)
