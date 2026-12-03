@@ -1,0 +1,5 @@
+# External check of the saved memory bank
+
+This exploratory follow-up is separate from the timed eight-task comparison. Its question is whether someone using the exact published seed-101 bank obtains useful forecasts on further datasets. The bank, descriptor scales, two classifiers, source records, corruption generators and scoring rule are fixed.
+
+Candidate UCI IDs in order are 12, 39, 59, 95, 107, 176, 212, 257, 350, 372, 563, 697, 763 and 827. They represent different named tasks outside the primary panel. Apply the same metadata, numeric completeness, duplicate handling and stratified size rules as the timed run. Record every exclusion. Use the first split seed (101) once per eligible task and classifier. Save all forecasts before evaluating any of these tasks. Compare equal weighting, inverse distance and nearest donor. Compute MAE with equal task weights. Publish all individual scores and label the panel as a convenience sample. Its tasks and estimates remain separate from the primary decision rule. The UCI task names, declared use and feature statistics may be inspected to check eligibility. No selection on measured accuracy or error is permitted.
