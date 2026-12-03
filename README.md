@@ -40,6 +40,14 @@ python forecast.py training_features.csv --model logistic
 
 Each output row describes a fault family and rate. A value of 8 means an estimated eight-percentage-point loss in balanced accuracy. All three estimates come from the same seven historical tasks. Matching the saved bank against the original first-seed files reproduced all eight targets' forecasts for both classifiers.
 
+## External check on eleven additional datasets
+
+The exact saved seed-101 bank was tested once on 11 further UCI tasks, with all forecasts written before scoring. Equal weighting had slightly lower error for both classifiers. For logistic regression the MAE was 7.739 points with equal weights and 7.761 with similarity weights. For random forests it was 7.314 and 7.390. An independent local replay reproduced all five result CSVs byte for byte. These eleven tasks use a single split each and have their own protocol and estimates.
+
+[Protocol recorded before evaluation](EXTERNAL_PROTOCOL.md) · [Individual task errors](external/by_dataset.csv) · [Eligibility](external/eligibility.csv) · [UCI credits](external/credits.json)
+
+To repeat this separate check, run `python external_check.py --out external-rerun`.
+
 ## Dataset coverage
 
 The [dataset audit](replication/dataset_audit.csv) gives counts before and after filtering, and [source credits](replication/credits.json) link to the publishers, creators and licenses. Of 16 downloaded UCI CSVs, 15 entered training. Shuttle fell below the class-support requirement after sampling. All seven source tasks have two classes. Several targets have more. Removing all repeated feature vectors changed the Maternal Health Risk task substantially, leaving 130 rows and two of its original three classes. Its score applies only to that subset. Raw inputs remain available at the linked UCI records.

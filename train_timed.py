@@ -28,8 +28,8 @@ def timestamp():
     return datetime.now(timezone.utc).isoformat()
 
 
-def load():
-    records = json.loads((BASE/"dataset_manifest.json").read_text())
+def load(manifest=None):
+    records = json.loads((manifest or BASE/"dataset_manifest.json").read_text())
     datasets = {}
     for r in records:
         i = r["id"]
@@ -142,5 +142,6 @@ def main():
 if __name__=="__main__":
     with threadpool_limits(limits=1):
         main()
+
 
 

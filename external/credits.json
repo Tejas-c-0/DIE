@@ -1,0 +1,130 @@
+[
+  {
+    "id": 59,
+    "title": "Letter Recognition",
+    "url": "https://archive.ics.uci.edu/dataset/59/letter+recognition",
+    "doi": "10.24432/C5ZP40",
+    "creators": [
+      "David Slate"
+    ],
+    "license_url": "https://creativecommons.org/licenses/by/4.0/legalcode"
+  },
+  {
+    "id": 95,
+    "title": "SPECT Heart",
+    "url": "https://archive.ics.uci.edu/dataset/95/spect+heart",
+    "doi": "10.24432/C5P304",
+    "creators": [
+      "Krzysztof Cios",
+      "Lukasz Kurgan",
+      "Lucy Goodenday"
+    ],
+    "license_url": "https://creativecommons.org/licenses/by/4.0/legalcode"
+  },
+  {
+    "id": 107,
+    "title": "Waveform Database Generator (Version 1)",
+    "url": "https://archive.ics.uci.edu/dataset/107/waveform+database+generator+version+1",
+    "doi": "10.24432/C5CS3C",
+    "creators": [
+      "L. Breiman",
+      "C.J. Stone"
+    ],
+    "license_url": "https://creativecommons.org/licenses/by/4.0/legalcode"
+  },
+  {
+    "id": 176,
+    "title": "Blood Transfusion Service Center",
+    "url": "https://archive.ics.uci.edu/dataset/176/blood+transfusion+service+center",
+    "doi": "10.24432/C5GS39",
+    "creators": [
+      "I-Cheng Yeh"
+    ],
+    "license_url": "https://creativecommons.org/licenses/by/4.0/legalcode"
+  },
+  {
+    "id": 212,
+    "title": "Vertebral Column",
+    "url": "https://archive.ics.uci.edu/dataset/212/vertebral+column",
+    "doi": "10.24432/C5K89B",
+    "creators": [
+      "Guilherme Barreto",
+      "Ajalmar Neto"
+    ],
+    "license_url": "https://creativecommons.org/licenses/by/4.0/legalcode"
+  },
+  {
+    "id": 257,
+    "title": "User Knowledge Modeling",
+    "url": "https://archive.ics.uci.edu/dataset/257/user+knowledge+modeling",
+    "doi": "10.24432/C5231X",
+    "creators": [
+      "Hamdi Kahraman",
+      "Ilhami Colak",
+      "Seref Sagiroglu"
+    ],
+    "license_url": "https://creativecommons.org/licenses/by/4.0/legalcode"
+  },
+  {
+    "id": 350,
+    "title": "Default of Credit Card Clients",
+    "url": "https://archive.ics.uci.edu/dataset/350/default+of+credit+card+clients",
+    "doi": "10.24432/C55S3H",
+    "creators": [
+      "I-Cheng Yeh"
+    ],
+    "license_url": "https://creativecommons.org/licenses/by/4.0/legalcode"
+  },
+  {
+    "id": 372,
+    "title": "HTRU2",
+    "url": "https://archive.ics.uci.edu/dataset/372/htru2",
+    "doi": "10.24432/C5DK6R",
+    "creators": [
+      "Robert Lyon"
+    ],
+    "license_url": "https://creativecommons.org/licenses/by/4.0/legalcode"
+  },
+  {
+    "id": 563,
+    "title": "Iranian Churn",
+    "url": "https://archive.ics.uci.edu/dataset/563/iranian+churn+dataset",
+    "doi": "10.24432/C5JW3Z",
+    "creators": [],
+    "license_url": "https://creativecommons.org/licenses/by/4.0/legalcode"
+  },
+  {
+    "id": 697,
+    "title": "Predict Students' Dropout and Academic Success",
+    "url": "https://archive.ics.uci.edu/dataset/697/predict+students+dropout+and+academic+success",
+    "doi": "10.24432/C5MC89",
+    "creators": [
+      "Valentim Realinho",
+      "M\u00f3nica Vieira Martins",
+      "Jorge Machado",
+      "Lu\u00eds Baptista"
+    ],
+    "license_url": "https://creativecommons.org/licenses/by/4.0/legalcode"
+  },
+  {
+    "id": 763,
+    "title": "Land Mines",
+    "url": "https://archive.ics.uci.edu/dataset/763/land+mines-1",
+    "doi": "10.24432/C54C8Z",
+    "creators": [
+      "Hamdi Tolga KAHRAMAN"
+    ],
+    "license_url": "https://creativecommons.org/licenses/by/4.0/legalcode"
+  },
+  {
+    "id": 827,
+    "title": "Sepsis Survival Minimal Clinical Records",
+    "url": "https://archive.ics.uci.edu/dataset/827/sepsis+survival+minimal+clinical+records",
+    "doi": "10.24432/C53C8N",
+    "creators": [
+      "Davide Chicco",
+      "Giuseppe Jurman"
+    ],
+    "license_url": "https://creativecommons.org/licenses/by/4.0/legalcode"
+  }
+]

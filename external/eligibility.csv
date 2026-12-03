@@ -1,0 +1,15 @@
+id,name,used_rows,status,url
+12,Balance Scale,0,Contains nonnumeric feature types,https://archive.ics.uci.edu/dataset/12/balance+scale
+39,Ecoli,0,"Missing, nonfinite, or fewer than 10 rows in a class",https://archive.ics.uci.edu/dataset/39/ecoli
+59,Letter Recognition,2400,included,https://archive.ics.uci.edu/dataset/59/letter+recognition
+95,SPECT Heart,203,included,https://archive.ics.uci.edu/dataset/95/spect+heart
+107,Waveform Database Generator (Version 1),2400,included,https://archive.ics.uci.edu/dataset/107/waveform+database+generator+version+1
+176,Blood Transfusion Service Center,433,included,https://archive.ics.uci.edu/dataset/176/blood+transfusion+service+center
+212,Vertebral Column,310,included,https://archive.ics.uci.edu/dataset/212/vertebral+column
+257,User Knowledge Modeling,403,included,https://archive.ics.uci.edu/dataset/257/user+knowledge+modeling
+350,Default of Credit Card Clients,2400,included,https://archive.ics.uci.edu/dataset/350/default+of+credit+card+clients
+372,HTRU2,2400,included,https://archive.ics.uci.edu/dataset/372/htru2
+563,Iranian Churn,2400,included,https://archive.ics.uci.edu/dataset/563/iranian+churn+dataset
+697,Predict Students' Dropout and Academic Success,2400,included,https://archive.ics.uci.edu/dataset/697/predict+students+dropout+and+academic+success
+763,Land Mines,338,included,https://archive.ics.uci.edu/dataset/763/land+mines-1
+827,Sepsis Survival Minimal Clinical Records,0,post-filter class support,https://archive.ics.uci.edu/dataset/827/sepsis+survival+minimal+clinical+records
