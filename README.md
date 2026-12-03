@@ -77,3 +77,7 @@ The [dataset audit](replication/dataset_audit.csv) gives counts before and after
 ## Research scope
 
 The pilot tested an established transfer strategy applied to vulnerability profiles. Prior work measured error sensitivity and used dataset characteristics to predict loss from missingness. The open question is when similarity improves over a condition-specific average on unfamiliar datasets. The January 1 target calls for a larger independent panel. [Literature review and next steps](Research%20report.md)
+
+## One-test follow-up
+
+Revealing the measured loss under 10% median replacement improved historical forecasts of the remaining eight conditions. A simple adjustment to the source average gave the lowest error on both panels for both classifiers. Matching sources by their response to the probe did less well. Probe and scoring measurements shared evaluation rows, so prospective validation remains open. [Results, limitations and reproduction](one_probe/README.md)
