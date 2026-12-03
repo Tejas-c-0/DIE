@@ -1,0 +1,17 @@
+id,name,role,downloaded_rows,unique_feature_rows,used_rows,features,classes_used,min_class_rows,license,dataset_page
+52,Ionosphere,source,351,349,349,34,2,124,https://creativecommons.org/licenses/by/4.0/legalcode,https://archive.ics.uci.edu/dataset/52/ionosphere
+151,"Connectionist Bench (Sonar, Mines vs. Rocks)",source,208,208,208,60,2,97,https://creativecommons.org/licenses/by/4.0/legalcode,https://archive.ics.uci.edu/dataset/151/connectionist+bench+sonar+mines+vs+rocks
+17,Breast Cancer Wisconsin (Diagnostic),source,569,569,569,30,2,212,https://creativecommons.org/licenses/by/4.0/legalcode,https://archive.ics.uci.edu/dataset/17/breast+cancer+wisconsin+diagnostic
+94,Spambase,source,4601,4024,2400,57,2,936,https://creativecommons.org/licenses/by/4.0/legalcode,https://archive.ics.uci.edu/dataset/94/spambase
+159,MAGIC Gamma Telescope,source,19020,18790,2400,10,2,825,https://creativecommons.org/licenses/by/4.0/legalcode,https://archive.ics.uci.edu/dataset/159/magic+gamma+telescope
+267,Banknote Authentication,source,1372,1337,1337,4,2,610,https://creativecommons.org/licenses/by/4.0/legalcode,https://archive.ics.uci.edu/dataset/267/banknote+authentication
+43,Haberman's Survival,source,306,261,261,3,2,71,https://creativecommons.org/licenses/by/4.0/legalcode,https://archive.ics.uci.edu/dataset/43/haberman+s+survival
+148,Statlog (Shuttle),source,58000,34156,0,7,0,0,https://creativecommons.org/licenses/by/4.0/legalcode,https://archive.ics.uci.edu/dataset/148/statlog+shuttle
+146,Statlog (Landsat Satellite),target,6435,6435,2400,36,6,233,https://creativecommons.org/licenses/by/4.0/legalcode,https://archive.ics.uci.edu/dataset/146/statlog+landsat+satellite
+329,Diabetic Retinopathy Debrecen,target,1151,1141,1141,19,2,540,https://creativecommons.org/licenses/by/4.0/legalcode,https://archive.ics.uci.edu/dataset/329/diabetic+retinopathy+debrecen
+545,Rice (Cammeo and Osmancik),target,3810,3810,2400,7,2,1027,https://creativecommons.org/licenses/by/4.0/legalcode,https://archive.ics.uci.edu/dataset/545/rice+cammeo+and+osmancik
+572,Taiwanese Bankruptcy Prediction,target,6819,6819,2400,95,2,77,https://creativecommons.org/licenses/by/4.0/legalcode,https://archive.ics.uci.edu/dataset/572/taiwanese+bankruptcy+prediction
+327,Phishing Websites,target,11055,3171,2400,30,2,925,https://creativecommons.org/licenses/by/4.0/legalcode,https://archive.ics.uci.edu/dataset/327/phishing+websites
+602,Dry Bean,target,13611,13475,2400,16,7,93,https://creativecommons.org/licenses/by/4.0/legalcode,https://archive.ics.uci.edu/dataset/602/dry+bean+dataset
+850,Raisin,target,900,900,900,7,2,450,https://creativecommons.org/licenses/by/4.0/legalcode,https://archive.ics.uci.edu/dataset/850/raisin
+863,Maternal Health Risk,target,1014,130,130,6,2,29,https://creativecommons.org/licenses/by/4.0/legalcode,https://archive.ics.uci.edu/dataset/863/maternal+health+risk

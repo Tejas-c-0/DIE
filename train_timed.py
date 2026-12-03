@@ -104,15 +104,19 @@ def block(datasets, folder, seed, model):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--seconds",type=int,default=1800)
+    stop = parser.add_mutually_exclusive_group()
+    stop.add_argument("--seconds",type=int)
+    stop.add_argument("--pairs",type=int,help="Reproduce a fixed number of seed pairs on another machine")
     parser.add_argument("--out",type=Path,required=True)
     args = parser.parse_args()
-    if args.seconds<=0:
-        parser.error("seconds must be positive")
+    if args.seconds is None and args.pairs is None:
+        args.seconds = 1800
+    if (args.seconds is not None and args.seconds<=0) or (args.pairs is not None and args.pairs<=0):
+        parser.error("The selected stopping limit must be positive")
     datasets = load()
     args.out.mkdir(parents=True, exist_ok=False)
     start = time.monotonic()
-    state = dict(started_utc=timestamp(),seconds_requested=args.seconds,
+    state = dict(started_utc=timestamp(),seconds_requested=args.seconds or 0, pairs_requested=args.pairs,
                  source=[i for i,v in datasets.items() if v[0]=="source"],
                  target=[i for i,v in datasets.items() if v[0]=="target"],blocks=[])
     def save():
@@ -122,7 +126,7 @@ def main():
         tmp.replace(path)
     save()
     pair = 0
-    while time.monotonic()-start < args.seconds:
+    while (pair < args.pairs if args.pairs is not None else time.monotonic()-start < args.seconds):
         seed = 101+pair
         for model in ("logistic","forest"):
             name = f"{seed}-{model}"
@@ -138,4 +142,5 @@ def main():
 if __name__=="__main__":
     with threadpool_limits(limits=1):
         main()
+
 

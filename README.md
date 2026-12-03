@@ -24,11 +24,25 @@ Python 3.12.7 was used. Install the dependencies in a virtual environment. These
 python -m pip install -r requirements.txt
 python pilot.py --out pilot-rerun
 python development.py
-python prepare_data.py
+python restore_data.py
 python train_timed.py --seconds 1800 --out timed-run
 ~~~
 
 Dataset downloads use UCI's public API. The manifest records the dataset pages, DOI where available, raw-file hashes and exclusions. The timed run keeps raw data in a local cache. It trains only on the training rows and evaluates synthetic changes in serving inputs. The model and loss forecast both depend on the selected classifier and fault conditions.
+
+## Try the saved memory on your own table
+
+The [measured source bank](replication/source_bank.json) contains both classifiers' nine-condition profiles from seed 101. Supply a CSV with a header and only numeric training features. Remove labels and identifier columns. The forecast needs neither target labels nor a paid service.
+
+~~~sh
+python forecast.py training_features.csv --model logistic
+~~~
+
+Each output row describes a fault family and rate. A value of 8 means an estimated eight-percentage-point loss in balanced accuracy. All three estimates come from the same seven historical tasks. Matching the saved bank against the original first-seed files reproduced all eight targets' forecasts for both classifiers.
+
+## Dataset coverage
+
+The [dataset audit](replication/dataset_audit.csv) gives counts before and after filtering, and [source credits](replication/credits.json) link to the publishers, creators and licenses. Of 16 downloaded UCI CSVs, 15 entered training. Shuttle fell below the class-support requirement after sampling. All seven source tasks have two classes. Several targets have more. Removing all repeated feature vectors changed the Maternal Health Risk task substantially, leaving 130 rows and two of its original three classes. Its score applies only to that subset. Raw inputs remain available at the linked UCI records.
 
 ## Research scope
 

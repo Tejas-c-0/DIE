@@ -1,0 +1,168 @@
+[
+  {
+    "id": 52,
+    "title": "Ionosphere",
+    "url": "https://archive.ics.uci.edu/dataset/52/ionosphere",
+    "doi": "10.24432/C5W01B",
+    "creators": [
+      "V. Sigillito",
+      "S. Wing",
+      "L. Hutton",
+      "K. Baker"
+    ],
+    "license_url": "https://creativecommons.org/licenses/by/4.0/legalcode"
+  },
+  {
+    "id": 151,
+    "title": "Connectionist Bench (Sonar, Mines vs. Rocks)",
+    "url": "https://archive.ics.uci.edu/dataset/151/connectionist+bench+sonar+mines+vs+rocks",
+    "doi": "10.24432/C5T01Q",
+    "creators": [
+      "Terry Sejnowski",
+      "R. Gorman"
+    ],
+    "license_url": "https://creativecommons.org/licenses/by/4.0/legalcode"
+  },
+  {
+    "id": 17,
+    "title": "Breast Cancer Wisconsin (Diagnostic)",
+    "url": "https://archive.ics.uci.edu/dataset/17/breast+cancer+wisconsin+diagnostic",
+    "doi": "10.24432/C5DW2B",
+    "creators": [
+      "William Wolberg",
+      "Olvi Mangasarian",
+      "Nick Street",
+      "W. Street"
+    ],
+    "license_url": "https://creativecommons.org/licenses/by/4.0/legalcode"
+  },
+  {
+    "id": 94,
+    "title": "Spambase",
+    "url": "https://archive.ics.uci.edu/dataset/94/spambase",
+    "doi": "10.24432/C53G6X",
+    "creators": [
+      "Mark Hopkins",
+      "Erik Reeber",
+      "George Forman",
+      "Jaap Suermondt"
+    ],
+    "license_url": "https://creativecommons.org/licenses/by/4.0/legalcode"
+  },
+  {
+    "id": 159,
+    "title": "MAGIC Gamma Telescope",
+    "url": "https://archive.ics.uci.edu/dataset/159/magic+gamma+telescope",
+    "doi": "10.24432/C52C8B",
+    "creators": [
+      "R. Bock"
+    ],
+    "license_url": "https://creativecommons.org/licenses/by/4.0/legalcode"
+  },
+  {
+    "id": 267,
+    "title": "Banknote Authentication",
+    "url": "https://archive.ics.uci.edu/dataset/267/banknote+authentication",
+    "doi": "10.24432/C55P57",
+    "creators": [
+      "Volker Lohweg"
+    ],
+    "license_url": "https://creativecommons.org/licenses/by/4.0/legalcode"
+  },
+  {
+    "id": 43,
+    "title": "Haberman's Survival",
+    "url": "https://archive.ics.uci.edu/dataset/43/haberman+s+survival",
+    "doi": "10.24432/C5XK51",
+    "creators": [
+      "S. Haberman"
+    ],
+    "license_url": "https://creativecommons.org/licenses/by/4.0/legalcode"
+  },
+  {
+    "id": 148,
+    "title": "Statlog (Shuttle)",
+    "url": "https://archive.ics.uci.edu/dataset/148/statlog+shuttle",
+    "doi": "10.24432/C5WS31",
+    "creators": [],
+    "license_url": "https://creativecommons.org/licenses/by/4.0/legalcode"
+  },
+  {
+    "id": 146,
+    "title": "Statlog (Landsat Satellite)",
+    "url": "https://archive.ics.uci.edu/dataset/146/statlog+landsat+satellite",
+    "doi": "10.24432/C55887",
+    "creators": [
+      "Ashwin Srinivasan"
+    ],
+    "license_url": "https://creativecommons.org/licenses/by/4.0/legalcode"
+  },
+  {
+    "id": 329,
+    "title": "Diabetic Retinopathy Debrecen",
+    "url": "https://archive.ics.uci.edu/dataset/329/diabetic+retinopathy+debrecen",
+    "doi": "10.24432/C5XP4P",
+    "creators": [
+      "Balint Antal",
+      "Andras Hajdu"
+    ],
+    "license_url": "https://creativecommons.org/licenses/by/4.0/legalcode"
+  },
+  {
+    "id": 545,
+    "title": "Rice (Cammeo and Osmancik)",
+    "url": "https://archive.ics.uci.edu/dataset/545/rice+cammeo+and+osmancik",
+    "doi": "10.24432/C5MW4Z",
+    "creators": [],
+    "license_url": "https://creativecommons.org/licenses/by/4.0/legalcode"
+  },
+  {
+    "id": 572,
+    "title": "Taiwanese Bankruptcy Prediction",
+    "url": "https://archive.ics.uci.edu/dataset/572/taiwanese+bankruptcy+prediction",
+    "doi": "10.24432/C5004D",
+    "creators": [],
+    "license_url": "https://creativecommons.org/licenses/by/4.0/legalcode"
+  },
+  {
+    "id": 327,
+    "title": "Phishing Websites",
+    "url": "https://archive.ics.uci.edu/dataset/327/phishing+websites",
+    "doi": "10.24432/C51W2X",
+    "creators": [
+      "Rami Mohammad",
+      "Lee McCluskey"
+    ],
+    "license_url": "https://creativecommons.org/licenses/by/4.0/legalcode"
+  },
+  {
+    "id": 602,
+    "title": "Dry Bean",
+    "url": "https://archive.ics.uci.edu/dataset/602/dry+bean+dataset",
+    "doi": "10.24432/C50S4B",
+    "creators": [],
+    "license_url": "https://creativecommons.org/licenses/by/4.0/legalcode"
+  },
+  {
+    "id": 850,
+    "title": "Raisin",
+    "url": "https://archive.ics.uci.edu/dataset/850/raisin",
+    "doi": "10.24432/C5660T",
+    "creators": [
+      "\u0130\u0307lkay \u00c7inar",
+      "Murat Koklu",
+      "Sakir Tasdemir"
+    ],
+    "license_url": "https://creativecommons.org/licenses/by/4.0/legalcode"
+  },
+  {
+    "id": 863,
+    "title": "Maternal Health Risk",
+    "url": "https://archive.ics.uci.edu/dataset/863/maternal+health+risk",
+    "doi": "10.24432/C5DP5D",
+    "creators": [
+      "Marzia Ahmed"
+    ],
+    "license_url": "https://creativecommons.org/licenses/by/4.0/legalcode"
+  }
+]
