@@ -1,0 +1,19 @@
+id,name,dataset_family,model,method,probe_is_most_damaging_of_nine,probe_damage_rank_of_nine
+193,Cardiotocography,fetal_cardiotocography,logistic,pool,0,8
+193,Cardiotocography,fetal_cardiotocography,logistic,offset,0,8
+193,Cardiotocography,fetal_cardiotocography,logistic,probe_match,0,8
+193,Cardiotocography,fetal_cardiotocography,forest,pool,0,7
+193,Cardiotocography,fetal_cardiotocography,forest,offset,0,7
+193,Cardiotocography,fetal_cardiotocography,forest,probe_match,0,7
+264,EEG Eye State,eeg_state,logistic,pool,0,9
+264,EEG Eye State,eeg_state,logistic,offset,0,9
+264,EEG Eye State,eeg_state,logistic,probe_match,0,9
+264,EEG Eye State,eeg_state,forest,pool,0,9
+264,EEG Eye State,eeg_state,forest,offset,0,9
+264,EEG Eye State,eeg_state,forest,probe_match,0,9
+229,Skin Segmentation,image_pixels,logistic,pool,1,1
+229,Skin Segmentation,image_pixels,logistic,offset,1,1
+229,Skin Segmentation,image_pixels,logistic,probe_match,1,1
+229,Skin Segmentation,image_pixels,forest,pool,0,9
+229,Skin Segmentation,image_pixels,forest,offset,0,9
+229,Skin Segmentation,image_pixels,forest,probe_match,0,9

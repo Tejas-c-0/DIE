@@ -1,0 +1,19 @@
+id,name,dataset_family,model,method,mae,next_test_top1,next_test_regret
+193,Cardiotocography,fetal_cardiotocography,logistic,pool,10.75155386636592,1,0.0
+193,Cardiotocography,fetal_cardiotocography,logistic,offset,4.526180019924812,1,0.0
+193,Cardiotocography,fetal_cardiotocography,logistic,probe_match,7.332777356289986,1,0.0
+193,Cardiotocography,fetal_cardiotocography,forest,pool,12.903857340895867,0,11.048250708070988
+193,Cardiotocography,fetal_cardiotocography,forest,offset,11.9980106920445,0,11.048250708070988
+193,Cardiotocography,fetal_cardiotocography,forest,probe_match,11.504860997543267,0,11.048250708070988
+264,EEG Eye State,eeg_state,logistic,pool,3.805292390122402,0,2.777777777777793
+264,EEG Eye State,eeg_state,logistic,offset,5.378534281859464,0,2.777777777777793
+264,EEG Eye State,eeg_state,logistic,probe_match,4.339006497231205,0,2.777777777777793
+264,EEG Eye State,eeg_state,forest,pool,5.4801714014846405,1,0.0
+264,EEG Eye State,eeg_state,forest,offset,2.500411068918055,1,0.0
+264,EEG Eye State,eeg_state,forest,probe_match,3.3301280614751847,1,0.0
+229,Skin Segmentation,image_pixels,logistic,pool,15.545252429283863,0,3.201718494271681
+229,Skin Segmentation,image_pixels,logistic,offset,12.939487956730225,0,3.201718494271681
+229,Skin Segmentation,image_pixels,logistic,probe_match,13.170296883625431,0,3.201718494271681
+229,Skin Segmentation,image_pixels,forest,pool,15.20820132565817,1,0.0
+229,Skin Segmentation,image_pixels,forest,offset,12.918161913270056,1,0.0
+229,Skin Segmentation,image_pixels,forest,probe_match,12.947124383089093,1,0.0
