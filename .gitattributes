@@ -9,3 +9,4 @@ external/*.json text eol=lf
 
 # Keep the exact bytes of the forecast file sealed before scoring.
 prospective/forecasts.csv -text
+broad_results/forecasts.csv -text
