@@ -1,0 +1,608 @@
+[
+  {
+    "class_counts": {
+      "0": 1200,
+      "1": 1200
+    },
+    "description": "This dataset was curated for [TabArena](https://tabarena.ai/) by the TabArena team\nas part of the [TabArena Tabular ML IID Study](https://tabarena.ai/data-tabular-ml-iid-study).\nFor more details on the study, see our [paper](https://tabarena.ai/paper-tabular-ml-iid-study).\n\n**Dataset Focus**: This dataset shall be used for evaluating predictive machine\nlearning models for independent and identically distributed tabular data. The\nintended task is classification.\n\n---\n#### Dataset Metadata\n- **Licence:** CC BY-SA\n- **Original Data Source:** https://www.openml.org/search?type=data&status=active&id=45538\n- **Reference (please cite)**: Ricci, Marco, et al. 'Machine-learning-based microwave sensing: A case study for the food industry.' IEEE Journal on Emerging and Selected Topics in Circuits and Systems 11.3 (2021): 503-514. https://doi.org/10.1109/JETCAS.2021.3097699; Urbinati, Luca, et al. 'A machine-learning based microwave sensing approach to food contaminant detection.' 2020 IEEE International Symposium on Circuits and Systems (ISCAS). IEEE, 2020. https://doi.org/10.1109/ISCAS45731.2020.9181293\n- **Dataset Year:** 2020\n- **Dataset Description:** see the reference and the original data source for details.\n\n#### Curation comments by the TabArena team (for code see the [page of the study](https://tabarena.ai/data-tabular-ml-iid-study)):\n- We select a features from a single frequency (10 GHz) as the authors also only considered this frequency for the final experiments.\n- Anomaly: we use the publicly available dataset state, which is without preprocessing. Moreover, we were not able to inverse the original ordinal encoding of the label.",
+    "download_url": "https://openml.org/datasets/0004/46930/dataset_46930.pq",
+    "family": "food_microwave_sensing",
+    "feature_names": [
+      "s12",
+      "s13",
+      "s14",
+      "s15",
+      "s16",
+      "s21",
+      "s23",
+      "s24",
+      "s25",
+      "s26",
+      "s31",
+      "s32",
+      "s34",
+      "s35",
+      "s36",
+      "s41",
+      "s42",
+      "s43",
+      "s45",
+      "s46",
+      "s51",
+      "s52",
+      "s53",
+      "s54",
+      "s56",
+      "s61",
+      "s62",
+      "s63",
+      "s64",
+      "s65"
+    ],
+    "id": 46930,
+    "license": "CC BY-SA",
+    "name": "hazelnut-spread-contaminant-detection",
+    "openml_url": "https://www.openml.org/d/46930",
+    "original_source_url": "https://www.openml.org/search?type=data&status=active&id=45538",
+    "partition_row_sha256": {
+      "probe": "39057bd967cb016959725925f069ff29cbdfa0767cf8fd39ed0a6a2477220ce4",
+      "score": "13d003729b99d0b6cab28556c10b5dca2020691c8e67ea48545d0ca8db673b42",
+      "train": "7101b9802dfabde553c6b29a440bdaf13da37eec96b27dd32e00c2f531002190"
+    },
+    "partition_support": {
+      "probe": {
+        "class_counts": {
+          "0": 240,
+          "1": 240
+        },
+        "minimum_class_rows": 240,
+        "rows": 480
+      },
+      "score": {
+        "class_counts": {
+          "0": 240,
+          "1": 240
+        },
+        "minimum_class_rows": 240,
+        "rows": 480
+      },
+      "train": {
+        "class_counts": {
+          "0": 720,
+          "1": 720
+        },
+        "minimum_class_rows": 720,
+        "rows": 1440
+      }
+    },
+    "row_overlap_checked": true,
+    "rows_sampled": 2400,
+    "sha256": "e77e8942836e009170196386614de7e378cde967787bef2445e241aaaa98791e",
+    "target_name": "Contaminated",
+    "version": "1"
+  },
+  {
+    "class_counts": {
+      "CERCEVELIK": 1248,
+      "URGUP_SIVRISI": 1152
+    },
+    "description": "This dataset was curated for [TabArena](https://tabarena.ai/) by the TabArena team\nas part of the [TabArena Tabular ML IID Study](https://tabarena.ai/data-tabular-ml-iid-study).\nFor more details on the study, see our [paper](https://tabarena.ai/paper-tabular-ml-iid-study).\n\n**Dataset Focus**: This dataset shall be used for evaluating predictive machine\nlearning models for independent and identically distributed tabular data. The\nintended task is classification.\n\n---\n#### Dataset Metadata\n- **Licence:** Public\n- **Original Data Source:** https://www.muratkoklu.com/datasets/\n- **Reference (please cite)**: KOKLU, M., SARIGIL, S. and OZBEK, O. (2021). 'The use of machine learning methods in classification of pumpkin seeds (Cucurbita pepo L.).' Genetic Resources and Crop Evolution, 68(7), 2713-2726. https://doi.org/10.1007/s10722-021-01226-0\n- **Dataset Year:** 2021\n- **Dataset Description:** see the reference and the original data source for details.\n\n#### Curation comments by the TabArena team (for code see the [page of the study](https://tabarena.ai/data-tabular-ml-iid-study)):\n- We renamed the target feature.",
+    "download_url": "https://openml.org/datasets/0004/46951/dataset_46951.pq",
+    "family": "pumpkin_seed_morphology",
+    "feature_names": [
+      "Area",
+      "Perimeter",
+      "Major_Axis_Length",
+      "Minor_Axis_Length",
+      "Convex_Area",
+      "Equiv_Diameter",
+      "Eccentricity",
+      "Solidity",
+      "Extent",
+      "Roundness",
+      "Aspect_Ration",
+      "Compactness"
+    ],
+    "id": 46951,
+    "license": "Public",
+    "name": "Pumpkin_Seeds",
+    "openml_url": "https://www.openml.org/d/46951",
+    "original_source_url": "https://www.muratkoklu.com/datasets/",
+    "partition_row_sha256": {
+      "probe": "811ea1213c41387e53e9992675a3d0b23fcdf6249538256938ba2687b7472672",
+      "score": "8985a6f094b7f45ba65df5a1d2b0225090821f9a26ea205cc0c3d3d26edafe12",
+      "train": "a9ce8c5741aba724caadde387d762b3ec7c950c359d384f5879e3cda79078f0a"
+    },
+    "partition_support": {
+      "probe": {
+        "class_counts": {
+          "CERCEVELIK": 250,
+          "URGUP_SIVRISI": 230
+        },
+        "minimum_class_rows": 230,
+        "rows": 480
+      },
+      "score": {
+        "class_counts": {
+          "CERCEVELIK": 249,
+          "URGUP_SIVRISI": 231
+        },
+        "minimum_class_rows": 231,
+        "rows": 480
+      },
+      "train": {
+        "class_counts": {
+          "CERCEVELIK": 749,
+          "URGUP_SIVRISI": 691
+        },
+        "minimum_class_rows": 691,
+        "rows": 1440
+      }
+    },
+    "row_overlap_checked": true,
+    "rows_sampled": 2400,
+    "sha256": "93e2f2c52a141a2b594e77287f9ae48454ea28141e2c5a189032909f92eefbed",
+    "target_name": "SeedType",
+    "version": "1"
+  },
+  {
+    "class_counts": {
+      "False": 1724,
+      "True": 676
+    },
+    "description": "**Source:** [UCI](https://archive.ics.uci.edu/ml/datasets/MiniBooNE+particle+identification#)\n\nByron Roe (byronroe '@' umich.edu)\nDepartment of Physics University of Michigan\nAnn Arbor, MI 48109\n\n\n**Data Set Information:**\n\nThis dataset is taken from the MiniBooNE experiment and is used to distinguish electron neutrinos (signal) from muon neutrinos (background).\n\nThis dataset is ordered. It first contains all signal observations, and then background observations.\n\n\n**Attribute Information:**\n\n50 particle ID variables (real) for each event.\n\n\n**Relevant Papers:**\n\nB. Roe et al., 'Boosted Decision Trees, an Alternative to Artificial Neural Networks' <[Web Link](https://arxiv.org/abs/physics/0408124)>,\narXiv:physics/0408124, Nucl. Instrum. Meth. A543, 577 (2005).",
+    "download_url": "https://openml.org/datasets/0004/41150/dataset_41150.pq",
+    "family": "miniboone_particle_events",
+    "feature_names": [
+      "ParticleID_0",
+      "ParticleID_1",
+      "ParticleID_2",
+      "ParticleID_3",
+      "ParticleID_4",
+      "ParticleID_5",
+      "ParticleID_6",
+      "ParticleID_7",
+      "ParticleID_8",
+      "ParticleID_9",
+      "ParticleID_10",
+      "ParticleID_11",
+      "ParticleID_12",
+      "ParticleID_13",
+      "ParticleID_14",
+      "ParticleID_15",
+      "ParticleID_16",
+      "ParticleID_17",
+      "ParticleID_18",
+      "ParticleID_19",
+      "ParticleID_20",
+      "ParticleID_21",
+      "ParticleID_22",
+      "ParticleID_23",
+      "ParticleID_24",
+      "ParticleID_25",
+      "ParticleID_26",
+      "ParticleID_27",
+      "ParticleID_28",
+      "ParticleID_29",
+      "ParticleID_30",
+      "ParticleID_31",
+      "ParticleID_32",
+      "ParticleID_33",
+      "ParticleID_34",
+      "ParticleID_35",
+      "ParticleID_36",
+      "ParticleID_37",
+      "ParticleID_38",
+      "ParticleID_39",
+      "ParticleID_40",
+      "ParticleID_41",
+      "ParticleID_42",
+      "ParticleID_43",
+      "ParticleID_44",
+      "ParticleID_45",
+      "ParticleID_46",
+      "ParticleID_47",
+      "ParticleID_48",
+      "ParticleID_49"
+    ],
+    "id": 41150,
+    "license": "CC0",
+    "name": "MiniBooNE",
+    "openml_url": "https://www.openml.org/d/41150",
+    "original_source_url": "http://archive.ics.uci.edu/ml/datasets/MiniBooNE particle identification#",
+    "partition_row_sha256": {
+      "probe": "7900b5553f9eebe4d5895b17e7917cb178298c0f2005bc5205c3c3e66eb5c106",
+      "score": "b0fcc4c95e7c1584d26244ef2aa6fce50837f9e1579251cafafe9d89b6bf87e7",
+      "train": "1d65a6bcf4956d148e6ec6566d755a37afa11c8f9a5ace58acb01f12cff6e0e0"
+    },
+    "partition_support": {
+      "probe": {
+        "class_counts": {
+          "False": 345,
+          "True": 135
+        },
+        "minimum_class_rows": 135,
+        "rows": 480
+      },
+      "score": {
+        "class_counts": {
+          "False": 345,
+          "True": 135
+        },
+        "minimum_class_rows": 135,
+        "rows": 480
+      },
+      "train": {
+        "class_counts": {
+          "False": 1034,
+          "True": 406
+        },
+        "minimum_class_rows": 406,
+        "rows": 1440
+      }
+    },
+    "row_overlap_checked": true,
+    "rows_sampled": 2400,
+    "sha256": "d6e1dd4c395e1ef456a048b55e10ed662e30203e8ebab2f3216f680c9d439646",
+    "target_name": "signal",
+    "version": "1"
+  },
+  {
+    "class_counts": {
+      "0": 1122,
+      "1": 1278
+    },
+    "description": "This is a smaller version of the original dataset, containing 1M rows. \n**Author**: Daniel Whiteson, University of California Irvine  \n**Source**: [UCI](https://archive.ics.uci.edu/ml/datasets/HIGGS)  \n**Please cite**: Baldi, P., P. Sadowski, and D. Whiteson. Searching for Exotic Particles in High-energy Physics with Deep Learning. Nature Communications 5 (July 2, 2014).  \n\n**Higgs Boson detection data**. The data has been produced using Monte Carlo simulations. The first 21 features (columns 2-22) are kinematic properties measured by the particle detectors in the accelerator. The last seven features are functions of the first 21 features; these are high-level features derived by physicists to help discriminate between the two classes. There is an interest in using deep learning methods to obviate the need for physicists to manually develop such features. The last 500,000 examples are used as a test set.\n\n**Note: This is the UCI Higgs dataset, same as version 1, but it fixes the definition of the class attribute, which is categorical, not numeric.**\n\n\n### Attribute Information\n* The first column is the class label (1 for signal, 0 for background)\n* 21 low-level features (kinematic properties): lepton pT, lepton eta, lepton phi, missing energy magnitude, missing energy phi, jet 1 pt, jet 1 eta, jet 1 phi, jet 1 b-tag, jet 2 pt, jet 2 eta, jet 2 phi, jet 2 b-tag, jet 3 pt, jet 3 eta, jet 3 phi, jet 3 b-tag, jet 4 pt, jet 4 eta, jet 4 phi, jet 4 b-tag\n* 7 high-level features derived by physicists: m_jj, m_jjj, m_lv, m_jlv, m_bb, m_wbb, m_wwbb. \n\nFor more detailed information about each feature see the original paper.\n\nRelevant Papers:\n\nBaldi, P., P. Sadowski, and D. Whiteson. Searching for Exotic Particles in High-energy Physics with Deep Learning. Nature Communications 5 (July 2, 2014).",
+    "download_url": "https://openml.org/datasets/0004/42769/dataset_42769.pq",
+    "family": "higgs_simulated_events",
+    "feature_names": [
+      "lepton_pT",
+      "lepton_eta",
+      "lepton_phi",
+      "missing_energy_magnitude",
+      "missing_energy_phi",
+      "jet_1_pt",
+      "jet_1_eta",
+      "jet_1_phi",
+      "jet_1_b-tag",
+      "jet_2_pt",
+      "jet_2_eta",
+      "jet_2_phi",
+      "jet_2_b-tag",
+      "jet_3_pt",
+      "jet_3_eta",
+      "jet_3_phi",
+      "jet_3_b-tag",
+      "jet_4_pt",
+      "jet_4_eta",
+      "jet_4_phi",
+      "jet_4_b-tag",
+      "m_jj",
+      "m_jjj",
+      "m_lv",
+      "m_jlv",
+      "m_bb",
+      "m_wbb",
+      "m_wwbb"
+    ],
+    "id": 42769,
+    "license": "Public",
+    "name": "Higgs",
+    "openml_url": "https://www.openml.org/d/42769",
+    "original_source_url": "[UCI](https://archive.ics.uci.edu/ml/datasets/HIGGS)",
+    "partition_row_sha256": {
+      "probe": "5c328d04489baf9d080fa4b04a0e5cba55933abe457e7e2d683a12f387ca0ce9",
+      "score": "c5e18f6d3e237b237a96edaedbdac63d3802904cb933b1ab043d4049b03d8255",
+      "train": "f6421db80318005b25d280625b3e62f0f0205f030030c4ecad2f9d31d923860d"
+    },
+    "partition_support": {
+      "probe": {
+        "class_counts": {
+          "0": 224,
+          "1": 256
+        },
+        "minimum_class_rows": 224,
+        "rows": 480
+      },
+      "score": {
+        "class_counts": {
+          "0": 225,
+          "1": 255
+        },
+        "minimum_class_rows": 225,
+        "rows": 480
+      },
+      "train": {
+        "class_counts": {
+          "0": 673,
+          "1": 767
+        },
+        "minimum_class_rows": 673,
+        "rows": 1440
+      }
+    },
+    "row_overlap_checked": true,
+    "rows_sampled": 2400,
+    "sha256": "3b3dc3f6e17182eb9e5cee9548375d69564696344f4da74e24ac1cc18585bba9",
+    "target_name": "target",
+    "version": "3"
+  },
+  {
+    "class_counts": {
+      "1": 1324,
+      "2": 1076
+    },
+    "description": "**Author**:   \n**Source**: KEEL\n**Please cite**:   \n\nAn artificial data set where instances belongs to several clusters with a banana shape. There are two attributes At1 and At2 corresponding to the x and y axis, respectively. The class label (-1 and 1) represents one of the two banana shapes in the dataset.",
+    "download_url": "https://openml.org/datasets/0000/1460/dataset_1460.pq",
+    "family": "keel_banana_synthetic",
+    "feature_names": [
+      "V1",
+      "V2"
+    ],
+    "id": 1460,
+    "license": "Public",
+    "name": "banana",
+    "openml_url": "https://www.openml.org/d/1460",
+    "original_source_url": "KEEL",
+    "partition_row_sha256": {
+      "probe": "abe6564005cb80c3b4cc62a0a72ae63188feda8425769a63cf94bfffbd998047",
+      "score": "351038f7e545279f91150bb9d144ade53fbfd53c9a3c50828f2d07bd55c93c1b",
+      "train": "c7f0edccd63feaba52175902b4a98a20852df096d4486649f0a3d9212975dfd0"
+    },
+    "partition_support": {
+      "probe": {
+        "class_counts": {
+          "1": 265,
+          "2": 215
+        },
+        "minimum_class_rows": 215,
+        "rows": 480
+      },
+      "score": {
+        "class_counts": {
+          "1": 265,
+          "2": 215
+        },
+        "minimum_class_rows": 215,
+        "rows": 480
+      },
+      "train": {
+        "class_counts": {
+          "1": 794,
+          "2": 646
+        },
+        "minimum_class_rows": 646,
+        "rows": 1440
+      }
+    },
+    "row_overlap_checked": true,
+    "rows_sampled": 2400,
+    "sha256": "661eec499e58c1c415e2f1b1ebaba2388731374f9938364e9056a4b67f8d1928",
+    "target_name": "Class",
+    "version": "1"
+  },
+  {
+    "class_counts": {
+      "1": 1201,
+      "2": 1199
+    },
+    "description": "**Author**: Michael Revow     \n**Source**: http://www.cs.toronto.edu/~delve/data/twonorm/desc.html  \n**Please cite**:     \n\n* Twonorm dataset\n\nThis is an implementation of Leo Breiman's twonorm example[1]. It is a 20 dimensional, 2 class classification example. Each class is drawn from a multivariate normal distribution with unit variance. Class 1 has mean (a,a,..a) while Class 2 has mean (-a,-a,..-a). Where a = 2/sqrt(20). Breiman reports the theoretical expected misclassification rate as 2.3%. He used 300 training examples with CART and found an error of 22.1%.",
+    "download_url": "https://openml.org/datasets/0000/1507/dataset_1507.pq",
+    "family": "delve_norm_synthetic",
+    "feature_names": [
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6",
+      "V7",
+      "V8",
+      "V9",
+      "V10",
+      "V11",
+      "V12",
+      "V13",
+      "V14",
+      "V15",
+      "V16",
+      "V17",
+      "V18",
+      "V19",
+      "V20"
+    ],
+    "id": 1507,
+    "license": "Public",
+    "name": "twonorm",
+    "openml_url": "https://www.openml.org/d/1507",
+    "original_source_url": "http://www.cs.toronto.edu/~delve/data/twonorm/desc.html",
+    "partition_row_sha256": {
+      "probe": "e6deb35e972dfa18a3bd9f0efb9420f960664762e7832fd485abfa82fa4e14ee",
+      "score": "56db7142fe10909d81ef7f1b9840062e83120500e3d9f345cd15be4130298662",
+      "train": "fe634964c608f7921440ea7c5ded558513ba27e218304dab5cf203c5b095fe79"
+    },
+    "partition_support": {
+      "probe": {
+        "class_counts": {
+          "1": 240,
+          "2": 240
+        },
+        "minimum_class_rows": 240,
+        "rows": 480
+      },
+      "score": {
+        "class_counts": {
+          "1": 240,
+          "2": 240
+        },
+        "minimum_class_rows": 240,
+        "rows": 480
+      },
+      "train": {
+        "class_counts": {
+          "1": 721,
+          "2": 719
+        },
+        "minimum_class_rows": 719,
+        "rows": 1440
+      }
+    },
+    "row_overlap_checked": true,
+    "rows_sampled": 2400,
+    "sha256": "7f7141540358a8e909aee2f159abcd7cfad8a060ca74989d5c5b00875866cf81",
+    "target_name": "Class",
+    "version": "1"
+  },
+  {
+    "class_counts": {
+      "0": 606,
+      "1": 606
+    },
+    "description": "**Author**: Lee Graham, Franz Oppacher  \n**Source**: [UCI](http://archive.ics.uci.edu/ml/datasets/hill-valley)  \n**Please cite**:   \n\nEach record represents 100 points on a two-dimensional graph. When plotted in order (from 1 through 100) as the Y coordinate, the points will create either a Hill (a \u201cbump\u201d in the terrain) or a Valley (a \u201cdip\u201d in the terrain). \nSee the original source for some examples of these graphs. \n\nIn the original form, there are six files. This is the non-noisy version, with training and test sets merged. \n\n### Attribute Information:\n\n1-100: Labeled \u201cX##\u201d. Floating point values (numeric), the Y-values of the graphs.  \n101: Labeled \u201cclass\u201d. Binary {0, 1} representing {valley, hill}",
+    "download_url": "https://openml.org/datasets/0000/1479/dataset_1479.pq",
+    "family": "hill_valley_curves",
+    "feature_names": [
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6",
+      "V7",
+      "V8",
+      "V9",
+      "V10",
+      "V11",
+      "V12",
+      "V13",
+      "V14",
+      "V15",
+      "V16",
+      "V17",
+      "V18",
+      "V19",
+      "V20",
+      "V21",
+      "V22",
+      "V23",
+      "V24",
+      "V25",
+      "V26",
+      "V27",
+      "V28",
+      "V29",
+      "V30",
+      "V31",
+      "V32",
+      "V33",
+      "V34",
+      "V35",
+      "V36",
+      "V37",
+      "V38",
+      "V39",
+      "V40",
+      "V41",
+      "V42",
+      "V43",
+      "V44",
+      "V45",
+      "V46",
+      "V47",
+      "V48",
+      "V49",
+      "V50",
+      "V51",
+      "V52",
+      "V53",
+      "V54",
+      "V55",
+      "V56",
+      "V57",
+      "V58",
+      "V59",
+      "V60",
+      "V61",
+      "V62",
+      "V63",
+      "V64",
+      "V65",
+      "V66",
+      "V67",
+      "V68",
+      "V69",
+      "V70",
+      "V71",
+      "V72",
+      "V73",
+      "V74",
+      "V75",
+      "V76",
+      "V77",
+      "V78",
+      "V79",
+      "V80",
+      "V81",
+      "V82",
+      "V83",
+      "V84",
+      "V85",
+      "V86",
+      "V87",
+      "V88",
+      "V89",
+      "V90",
+      "V91",
+      "V92",
+      "V93",
+      "V94",
+      "V95",
+      "V96",
+      "V97",
+      "V98",
+      "V99",
+      "V100"
+    ],
+    "id": 1479,
+    "license": "Public",
+    "name": "hill-valley",
+    "openml_url": "https://www.openml.org/d/1479",
+    "original_source_url": "[UCI](http://archive.ics.uci.edu/ml/datasets/hill-valley)",
+    "partition_row_sha256": {
+      "probe": "2ddf4cd90afabd8bcb61adcef97bf006b45e45f9a22bb4778a2d6d2e343dad13",
+      "score": "197ff867f895f1dcdf4acb546d63651b8d9e4bc30c90dc070fe1d9b262b3ccee",
+      "train": "6c61834038912eaeb335c01d24772e67266e8f1909cfcadac5fc1d694f699e31"
+    },
+    "partition_support": {
+      "probe": {
+        "class_counts": {
+          "0": 121,
+          "1": 121
+        },
+        "minimum_class_rows": 121,
+        "rows": 242
+      },
+      "score": {
+        "class_counts": {
+          "0": 121,
+          "1": 122
+        },
+        "minimum_class_rows": 121,
+        "rows": 243
+      },
+      "train": {
+        "class_counts": {
+          "0": 364,
+          "1": 363
+        },
+        "minimum_class_rows": 363,
+        "rows": 727
+      }
+    },
+    "row_overlap_checked": true,
+    "rows_sampled": 1212,
+    "sha256": "fd973d093ac6250cb514df157ea036787d3018074105bf7ea5d87c3c93bbd28d",
+    "target_name": "Class",
+    "version": "1"
+  }
+]
