@@ -97,3 +97,67 @@ The local-CPU run used seed 20261203 for one 60/20/20 split per task, fixed inde
 Re-run with `python prospective.py --out prospective-rerun`; run the focused safeguards with `python -m unittest -v test_prospective`.
 
 Protocol: [PROSPECTIVE_PROTOCOL.md](PROSPECTIVE_PROTOCOL.md) · [Executed notebook](Prospective%20replication.ipynb) · [Runnable experiment](prospective.py) · [Dataset audit](prospective/dataset_audit.csv) · [Fingerprints](prospective/fingerprints.json) · [Saved forecasts](prospective/forecasts.csv) · [Scoring outcomes](prospective/outcomes.csv) · [Family uncertainty](prospective/uncertainty.csv) · [Per-dataset errors](prospective/by_dataset.csv) · [Timing](prospective/timing.csv)
+
+## Broader prospective one-probe replication
+
+![Broader replication logistic forecast-error and result figure](broad_results/broader_results.png)
+
+A second stacked study froze a 26-candidate search and ran preflight **before
+any corruption scoring**. Seven independent families passed the unchanged
+numeric, license-review, overlap, deduplication, split-support, and leakage
+rules; that is below the target of 12, so this result is explicitly incomplete
+as a 12-family replication.
+
+For logistic regression, equal-family-weighted mean absolute forecast error was
+**8.308 percentage points** for source pooling, **7.244** for the probe offset,
+and **6.594** for probe-response matching. Offset was 12.803% lower than
+pooling, but the paired seven-family bootstrap interval was
+[-11.905%, 34.850%], so it did not meet the >=2% practical threshold with a
+positive lower bound. Probe matching was 20.631% lower than pooling
+(CI [5.429%, 35.107%]), but matching versus offset was inconclusive at 8.977%
+(CI [-7.028%, 24.630%]). Thus the evidence does not establish that matching
+adds value beyond the offset on this panel.
+
+Random forests were secondary: offset MAE was 3.139 versus 4.046 for pooling
+(22.422% lower; CI [-0.815%, 44.388%]); matching was 12.331% lower than pooling
+(CI [-1.078%, 25.188%]), while matching versus offset was inconclusive
+(-13.008%; CI [-47.739%, 9.057%]).
+
+Matching and pooling had the same logistic top-1 result in this run (4/7
+datasets selected the actual worst condition) and the same mean ranking regret
+(1.740 percentage points). The offset preserves pooling's ranking exactly, as
+verified in code. Consequently, the offset and matching-vs-pooling result does
+not establish an improvement in choosing the test to run first.
+
+The probe used 480 labeled rows for six datasets and 242/243 probe/score rows
+for Hill-Valley. Mean model-fit time was 0.032 s logistic and 0.401 s forest;
+the clean-probe plus one-probe-cost was 0.0106 s and 0.0278 s, while the clean
+plus nine-condition suite took 0.0457 s and 0.1289 s, excluding data download.
+The measured savings are tiny at these dataset sizes, so the probe cost does
+not appear practically material on this local CPU.
+
+Candidates that did not pass were excluded with exact reasons, including
+missing values, nominal predictors, prior-family overlap, trajectory/recording/
+spatial/batch dependence, and unsupported per-split class counts. The complete
+audit and family assignments are published. Downloads from `OpenML` were public
+and local; licenses are recorded exactly, including literal `Public`, and no
+raw data is redistributed.
+
+The forecast CSV contains 336 rows and was SHA-256
+`1f5a0f2b09469cbe03d64a883fb27b0d3cac521d13c81027b67d0b5e5e8c0d53`. It was
+committed before scoring, verified as Git blob
+`c9c13cfb9636ef06d6796209b445f3047b80c529`, and remained byte-for-byte unchanged
+after scoring.
+
+Broader protocol: [BROAD_PANEL_PROTOCOL.md](BROAD_PANEL_PROTOCOL.md) ·
+[Preflight audit](broad_preflight/eligibility_audit.csv) ·
+[Frozen panel](broad_preflight/frozen_panel.json) ·
+[Runnable preflight](broad_preflight.py) ·
+[Runnable forecast/score](broad_prospective.py) ·
+[Forecasts](broad_results/forecasts.csv) ·
+[Outcomes](broad_results/outcomes.csv) ·
+[Per-dataset](broad_results/by_dataset.csv) ·
+[Family results](broad_results/family_results.csv) ·
+[Uncertainty](broad_results/uncertainty.csv) ·
+[Probe timing](broad_results/forecast_timing.csv) ·
+[Scoring timing](broad_results/scoring_timing.csv)
